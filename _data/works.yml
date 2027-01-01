@@ -346,7 +346,7 @@
   date: 2026-10
 - category: magazine
   title: "キネマ旬報 2026年10月号"
-  url: "https://www.kinejunshop.com/"
+  url: "https://www.kinejunshop.com/items/156887886"
   image: images/magazine_16.jpg
   note: "『わたしの知らない子どもたち』西川美和監督×小八重葵美さんの対談を担当"
   date: 2026-09
@@ -364,7 +364,7 @@
   date: 2026-08
 - category: magazine
   title: "日経エンタテインメント！2026年7月号"
-  url: "https://xtrend.nikkei.com/atcl/ent/mag/backnumber/"
+  url: "https://project.nikkeibp.co.jp/ent/monthly/2026/07/"
   image: images/magazine_14.jpg
   note: "タレントパワーランキング特集で本田響矢さん、髙石あかりさんのインタビューを担当"
   date: 2026-06
@@ -416,6 +416,12 @@
   image: images/book_10.jpg
   note: "神木隆之介さん×浜辺美波さんの対談、長澤まさみさん、吉岡秀隆さん、田中泯さん、佐々木蔵之介さん、山崎貴監督、白組、IMAX CEOほかのインタビューを担当"
   date: 2026-11
+- category: book
+  title: "BEST FATHER BOOK 2026（ベスト・ファーザー ブック2026）"
+  url: "https://onlineshop.mfu.or.jp/items/145841753"
+  image: images/book_11.jpg
+  note: "神田伯山さん、吉田鋼太郎さん、澤部佑さん、福澤達哉さんのインタビューを担当"
+  date: 2026-06
 - category: book
   title: "映画監督への道"
   url: "https://amzn.asia/d/0hi4sodi"
