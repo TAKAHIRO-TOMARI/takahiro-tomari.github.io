@@ -283,3 +283,34 @@ mark.mk-coral{background-image:linear-gradient(var(--coral),var(--coral));color:
   :root{--sec:72px}
   .tile,.shape-tall.tile{padding:28px 12px 14px}
 }
+
+/* ---- genre panels: three small article cards that fan out ---- */
+.deck{position:relative;width:min(640px,92vw);height:250px;display:flex;justify-content:center}
+.deck-tall{height:290px}
+.dcard{position:absolute;top:0;left:50%;width:190px;margin-left:-95px;background:var(--white);color:var(--ink);padding:8px 8px 10px;box-shadow:0 18px 30px -16px rgba(0,0,0,.45);transition:transform .9s var(--ease),box-shadow .3s}
+.deck-tall .dcard{width:160px;margin-left:-80px}
+.dimg{display:block;overflow:hidden}
+.dimg img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .6s var(--ease)}
+.deck-tall .dimg img{aspect-ratio:3/4}
+.dtitle{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.72rem;font-weight:700;line-height:1.5;margin-top:7px}
+.dc1{transform:rotate(-3deg);z-index:3}
+.dc2{transform:rotate(2deg) translateY(6px);z-index:2}
+.dc3{transform:rotate(-1deg) translateY(12px);z-index:1}
+.deck.open .dc1{transform:translateX(-210px) rotate(-6deg) translateY(14px)}
+.deck.open .dc2{transform:translateX(0) rotate(0deg)}
+.deck.open .dc3{transform:translateX(210px) rotate(6deg) translateY(14px)}
+.deck-tall.open .dc1{transform:translateX(-180px) rotate(-6deg) translateY(14px)}
+.deck-tall.open .dc3{transform:translateX(180px) rotate(6deg) translateY(14px)}
+.dcard:hover{z-index:5;box-shadow:0 24px 40px -16px rgba(0,0,0,.55)}
+.dcard:hover .dimg img{transform:scale(1.06)}
+.deck.open .dcard:hover{translate:0 -8px}
+@media (max-width:720px){
+  .deck{height:210px}
+  .deck-tall{height:250px}
+  .dcard{width:128px;margin-left:-64px;padding:6px}
+  .deck-tall .dcard{width:112px;margin-left:-56px}
+  .dtitle{font-size:.62rem;-webkit-line-clamp:2}
+  .deck.open .dc1,.deck-tall.open .dc1{transform:translateX(-118px) rotate(-6deg) translateY(12px)}
+  .deck.open .dc3,.deck-tall.open .dc3{transform:translateX(118px) rotate(6deg) translateY(12px)}
+}
+@media (prefers-reduced-motion:reduce){.deck .dc1{transform:translateX(-210px)}.deck .dc3{transform:translateX(210px)}}

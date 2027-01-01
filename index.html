@@ -94,7 +94,15 @@ layout: null
   {%- assign rc = cats | where: "id", rid | first -%}
   {%- assign latest = works | where: "category", rid | first -%}
   <div class="role" style="--bg:{{ rolecolors[forloop.index0] }}">
-    <figure class="{% if rc.shape == 'tall' %}tall{% endif %}"><img src="{{ latest.image }}" alt="" loading="lazy"><span class="chip-sq" style="background:{{ chipcolors[forloop.index0] }}"></span></figure>
+    <div class="deck{% if rc.shape == 'tall' %} deck-tall{% endif %}">
+      {%- assign top3 = works | where: "category", rid -%}
+      {%- for w in top3 limit: 3 -%}
+      <a class="dcard dc{{ forloop.index }}" href="{{ w.url }}" target="_blank" rel="noopener">
+        <span class="dimg"><img src="{{ w.image }}" alt="" loading="lazy"></span>
+        <span class="dtitle">{{ w.title }}</span>
+      </a>
+      {%- endfor -%}
+    </div>
     <h3><span class="role-en">{% if rid == "magazine" %}Magazines &amp; Books{% elsif rid == "directors" %}Film Directors{% else %}{{ rc.en }}{% endif %}</span><span class="role-ja" data-l="ja">{% if rid == "magazine" %}雑誌・書籍{% else %}{{ rc.label }}{% endif %}</span></h3>
   </div>
   {%- endfor -%}
@@ -237,6 +245,10 @@ layout: null
     requestAnimationFrame(step);
   }),{threshold:.6});
   document.querySelectorAll('.count').forEach(el=>cio.observe(el));
+
+  // fan out the article cards when a panel comes into view
+  const dio=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('open',e.isIntersecting)),{threshold:.45});
+  document.querySelectorAll('.deck').forEach(d=>dio.observe(d));
 
   // bar accent follows the half you are in
   const bar=document.getElementById('bar');
