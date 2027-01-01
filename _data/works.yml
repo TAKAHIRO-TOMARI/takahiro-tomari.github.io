@@ -321,6 +321,12 @@
 
 # ---------- magazine ----------
 - category: magazine
+  title: "日経エンタテインメント！2027年2月号"
+  url: "https://project.nikkeibp.co.jp/ent/monthly/2027/02/"
+  image: images/magazine_17.jpg
+  note: "「2027年の新主役100人」齊藤なぎささんインタビューを担当"
+  date: 2027-01
+- category: magazine
   title: "日経エンタテインメント！2027年1月号"
   url: "https://xtrend.nikkei.com/atcl/ent/mag/backnumber/00007/"
   image: images/magazine_09.jpg
