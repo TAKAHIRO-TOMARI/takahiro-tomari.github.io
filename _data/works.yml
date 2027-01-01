@@ -17,6 +17,42 @@
 
 # ---------- actors ----------
 - category: actors
+  title: "2026年「来年の顔」K（&TEAM） 「最終目標は日本で一番愛される人」"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01313/00022/"
+  media: "日経クロストレンド"
+  image: images/actor_16.jpg
+  date: 2026-12
+- category: actors
+  title: "『赤灯えれじい』で連ドラ初主演、2年連続カンヌも。黒崎煌代のタレントパワーを徹底解析"
+  url: "https://tpranking.com/next-kurosakikodai"
+  media: "タレントパワーランキング"
+  image: images/actor_19.jpg
+  date: 2026-12
+- category: actors
+  title: "2026年「今年の音」はM!LK 激動の1年を振り返る独占インタビュー"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01313/00011/"
+  media: "日経クロストレンド"
+  image: images/actor_17.jpg
+  date: 2026-12
+- category: actors
+  title: "次世代の「国宝級イケメン」で頂点に立った杢代和人のタレントパワーを徹底解析"
+  url: "https://tpranking.com/next-mokudaikazuto"
+  media: "タレントパワーランキング"
+  image: images/actor_20.jpg
+  date: 2026-09
+- category: actors
+  title: "早瀬憩 映画6本にドラマ2本、ひっぱりだこの19歳が初ヒロインに挑戦"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00602/00087/"
+  media: "日経クロストレンド"
+  image: images/actor_18.jpg
+  date: 2026-08
+- category: actors
+  title: "「美しすぎる」ルックスと自在の演技で急成長！岩瀬洋志のタレントパワーを徹底解析"
+  url: "https://tpranking.com/next-iwaseyoji"
+  media: "タレントパワーランキング"
+  image: images/actor_21.jpg
+  date: 2026-06
+- category: actors
   title: "日曜劇場は車いすラグビー 堤真一・山田裕貴・有村架純が伝えたいこと"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01374/00004/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
   media: "日経クロストレンド"
@@ -93,6 +129,78 @@
   image: images/actor_12.jpg
 
 # ---------- directors ----------
+- category: directors
+  title: "岡田准一×松坂桃李×仲野太賀が豪華共演 瀬々敬久監督『SUKIYAKI 上を向いて歩こう』"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00041/"
+  media: "日経クロストレンド"
+  image: images/director_14.jpg
+  date: 2026-12
+- category: directors
+  title: "『ゴジラ-0.0』山崎貴監督 アカデミー賞受賞作の続編 撮影、VFX、音響など全て「進化させた」"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00037/"
+  media: "日経クロストレンド"
+  image: images/director_15.jpg
+  date: 2026-11
+- category: directors
+  title: "岨手由貴子監督『すべて真夜中の恋人たち』孤独やアイデンティティーを光で描く"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00036/"
+  media: "日経クロストレンド"
+  image: images/director_16.jpg
+  date: 2026-11
+- category: directors
+  title: "3人の「さとこ」が自らの人生を書く 沖田修一監督『さとこはいつも』"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00035/"
+  media: "日経クロストレンド"
+  image: images/director_17.jpg
+  date: 2026-10
+- category: directors
+  title: "「八つ墓村」はSNS時代の恐怖を映す 清水崇が挑んだ令和版横溝ミステリー"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00032/"
+  media: "日経クロストレンド"
+  image: images/director_18.jpg
+  date: 2026-09
+- category: directors
+  title: "小林聖太郎監督『平行と垂直』 安田章大×のんで描くASD青年を取り巻く温かな日常"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00031/"
+  media: "日経クロストレンド"
+  image: images/director_19.jpg
+  date: 2026-08
+- category: directors
+  title: "『キングダム』プロデューサー マンガ実写化の雄が明かす成功の秘訣と邦画の未来"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00030/"
+  media: "日経クロストレンド"
+  image: images/director_20.jpg
+  date: 2026-07
+- category: directors
+  title: "『キングダム 魂の決戦』佐藤信介監督が目指してきた「夢の拡大」とは"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00029/"
+  media: "日経クロストレンド"
+  image: images/director_21.jpg
+  date: 2026-07
+- category: directors
+  title: "天野千尋監督『マジカル・シークレット・ツアー』金塊の密輸で見つけた「自分の意志」"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00026/"
+  media: "日経クロストレンド"
+  image: images/director_22.jpg
+  date: 2026-06
+- category: directors
+  title: "世界三大映画祭受賞の濱口竜介監督が語る「カンヌ一強」と邦画発展の鍵"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01409/00004/"
+  media: "日経クロストレンド"
+  image: images/director_23.jpg
+  date: 2026-06
+- category: directors
+  title: "是枝裕和監督が見たカンヌ映画祭の「日本イヤー」と邦画の課題"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01409/00003/"
+  media: "日経クロストレンド"
+  image: images/director_24.jpg
+  date: 2026-06
+- category: directors
+  title: "吉野耕平監督、小説『君のクイズ』映像化で意識した「3つの柱」"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00023/"
+  media: "日経クロストレンド"
+  image: images/director_25.jpg
+  date: 2026-06
 - category: directors
   title: "田口トモロヲ✕宮藤官九郎が青春映画で描くパンク精神"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00021/"
@@ -213,6 +321,54 @@
 
 # ---------- magazine ----------
 - category: magazine
+  title: "日経エンタテインメント！2027年1月号"
+  url: "https://xtrend.nikkei.com/atcl/ent/mag/backnumber/00007/"
+  image: images/magazine_09.jpg
+  note: "「2026年の顔」白石聖さんインタビュー、「エンタメベスト10」の『ゴジラ-0.0』を担当"
+  date: 2026-12
+- category: magazine
+  title: "日経トレンディ2027年1月号"
+  url: "https://xtrend.nikkei.com/atcl/tre/mag/backnumber/202701/"
+  image: images/magazine_15.jpg
+  note: "「来年の顔」K（&TEAM）の原稿を担当"
+  date: 2026-12
+- category: magazine
+  title: "日経トレンディ2026年12月号"
+  url: "https://books.rakuten.co.jp/rb/18864878/"
+  image: images/magazine_13.jpg
+  note: "M!LKのインタビューを担当"
+  date: 2026-11
+- category: magazine
+  title: "日経エンタテインメント！2026年11月号"
+  url: "https://xtrend.nikkei.com/atcl/ent/mag/backnumber/00003/"
+  image: images/magazine_10.jpg
+  note: "特集『ゴジラ-0.0』（吉岡秀隆さん、長澤まさみさんほか）、新ドラマ特集『俺たちの箱根駅伝』、原菜乃華さんインタビューを担当"
+  date: 2026-10
+- category: magazine
+  title: "キネマ旬報 2026年10月号"
+  url: "https://www.kinejunshop.com/"
+  image: images/magazine_16.jpg
+  note: "『わたしの知らない子どもたち』西川美和監督×小八重葵美さんの対談を担当"
+  date: 2026-09
+- category: magazine
+  title: "日経エンタテインメント！2026年10月号"
+  url: "https://xtrend.nikkei.com/atcl/ent/mag/backnumber/202610/"
+  image: images/magazine_11.jpg
+  note: "特集「“推し活”のリアル」を担当"
+  date: 2026-09
+- category: magazine
+  title: "日経エンタテインメント！2026年9月号"
+  url: "https://xtrend.nikkei.com/atcl/ent/mag/backnumber/202609/"
+  image: images/magazine_12.jpg
+  note: "特集「“続ける”という才能」で松本若菜さんのインタビューを担当"
+  date: 2026-08
+- category: magazine
+  title: "日経エンタテインメント！2026年7月号"
+  url: "https://xtrend.nikkei.com/atcl/ent/mag/backnumber/"
+  image: images/magazine_14.jpg
+  note: "タレントパワーランキング特集で本田響矢さん、髙石あかりさんのインタビューを担当"
+  date: 2026-06
+- category: magazine
   title: "キネマ旬報 2026年6月号"
   url: "https://www.kinejunshop.com/items/144743872"
   image: images/magazine_07.jpg
@@ -254,6 +410,12 @@
   note: "「ヒットメーカー・オブ・ザ・イヤー」李相日監督（国宝）、坂田悠人氏（8番出口）らを担当"
 
 # ---------- book ----------
+- category: book
+  title: "日経エンタテインメント！『ゴジラ-0.0』Special"
+  url: "https://books.rakuten.co.jp/rb/18866785/"
+  image: images/book_10.jpg
+  note: "神木隆之介さん×浜辺美波さんの対談、長澤まさみさん、吉岡秀隆さん、田中泯さん、佐々木蔵之介さん、山崎貴監督、白組、IMAX CEOほかのインタビューを担当"
+  date: 2026-11
 - category: book
   title: "映画監督への道"
   url: "https://amzn.asia/d/0hi4sodi"
@@ -301,6 +463,54 @@
   note: "豊嶋花、井本彩花インタビュー、「Z世代女優出演注目作品紹介」などを担当"
 
 # ---------- etc ----------
+- category: etc
+  title: "日本最大の”制作会社” 日テレとTBSが見据えるテレビ局のグローバル戦略とは"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01522/00004/"
+  media: "日経クロストレンド"
+  image: images/etc_20.jpg
+  date: 2026-12
+- category: etc
+  title: "三菱UFJ銀行が動き出した理由 映画ファンドで変わるコンテンツ投資"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01522/00003/"
+  media: "日経クロストレンド"
+  image: images/etc_21.jpg
+  date: 2026-12
+- category: etc
+  title: "映画やアニメの国際共同製作ですべきことは？ 日本式「空気を読む」はダメ"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01522/00001/"
+  media: "日経クロストレンド"
+  image: images/etc_22.jpg
+  date: 2026-12
+- category: etc
+  title: "コンテンツマーケットTIFFCOMで見えた 日本IPのグローバル成功例とAI利用トレンド"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01522/00002/"
+  media: "日経クロストレンド"
+  image: images/etc_23.jpg
+  date: 2026-11
+- category: etc
+  title: "IMAXのCEOが語る世界第3位の日本市場と『ゴジラ-0.0』とのタッグ"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00934/00017/"
+  media: "日経クロストレンド"
+  image: images/etc_24.jpg
+  date: 2026-11
+- category: etc
+  title: "『俺たちの箱根駅伝』 中継局の日テレが1年がかりで描く大作の舞台裏"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00897/00084/"
+  media: "日経クロストレンド"
+  image: images/etc_25.jpg
+  date: 2026-10
+- category: etc
+  title: "推し活マップ「飢餓感×お薦め熱量」大公開 山田涼介、超かぐや姫！も上位"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01466/00005/"
+  media: "日経クロストレンド"
+  image: images/etc_26.jpg
+  date: 2026-09
+- category: etc
+  title: "ヒットメーカー・山田兼司Ｐが語る、今、日本映画に訪れているチャンス"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01206/00004/"
+  media: "日経クロストレンド"
+  image: images/etc_27.jpg
+  date: 2026-06
 - category: etc
   title: "ヒットメーカーが新たな座組で届ける『田鎖ブラザーズ』"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00897/00070/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
