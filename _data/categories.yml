@@ -7,14 +7,14 @@
   label: 映画監督
   en: Directors
   shape: wide
-- id: cm
-  label: CM・広告
-  en: Commercials
-  shape: wide
 - id: magazine
   label: 雑誌
   en: Magazines
   shape: tall
+- id: cm
+  label: CM・広告
+  en: Commercials
+  shape: wide
 - id: book
   label: 編著書・ムック
   en: Books
