@@ -1,0 +1,9 @@
+# 掲載媒体の英語表記（works.yml の media と同じ表記で書く）
+- ja: 日経クロストレンド
+  en: Nikkei xTrend
+- ja: ABCマガジン
+  en: ABC Magazine
+- ja: 集英社オンライン
+  en: Shueisha Online
+- ja: タレントパワーランキング
+  en: Talent Power Ranking
