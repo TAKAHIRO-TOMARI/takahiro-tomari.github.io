@@ -3,6 +3,11 @@ layout: null
 ---
 {%- assign cats = site.data.categories -%}
 {%- assign works = site.data.works -%}
+{%- assign actors = works | where: "category", "actors" -%}
+{%- assign directors = works | where: "category", "directors" -%}
+{%- assign cms = works | where: "category", "cm" -%}
+{%- assign mags = works | where: "category", "magazine" -%}
+{%- assign books = works | where: "category", "book" -%}
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -15,119 +20,127 @@ layout: null
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>try{var l=localStorage.getItem('lang');if(l==='en')document.documentElement.lang='en'}catch(e){}</script>
+<script>try{if(localStorage.getItem('lang')==='en')document.documentElement.lang='en'}catch(e){}</script>
 </head>
 <body>
 
-<header class="top">
-  <a class="logo" href="#top"><span class="logo-en">TOMARI</span><span class="logo-sub"><span data-l="ja">ライター／インタビュアー</span><span data-l="en">Writer / Interviewer</span></span></a>
-  <button class="lang" id="lang" type="button" aria-label="Language">
-    <span class="lang-ja">JP</span><span class="lang-en">EN</span><i></i>
-  </button>
-</header>
-
-<nav class="bar">
-  <a href="#works">Works</a>
-  <a href="#profile">Profile</a>
-  <a href="#interviewees">Interviewees</a>
-  <a href="#contact">Contact</a>
-</nav>
-
-<!-- ===== Hero: kraft folder collage ===== -->
-<section class="hero" id="top">
-  <div class="folder">
-    <div class="folder-tab"></div>
-    <div class="board" id="board">
-
-      <div class="panel p-name" data-depth="8">
-        <p class="kicker"><span data-l="ja">ライター／インタビュアー</span><span data-l="en">Writer / Interviewer</span></p>
-        <h1 class="name"><span data-l="ja">泊 貴洋</span><span data-l="en">Takahiro<br>Tomari</span></h1>
-        <p class="name-sub"><span data-l="ja">TAKAHIRO TOMARI</span><span data-l="en">泊 貴洋</span></p>
-        <p class="name-lead"><span data-l="ja">映画・ドラマ・カルチャーを中心に、俳優、監督、つくり手の言葉を届けています。</span><span data-l="en">Interviews and features on film, TV drama and culture — giving voice to actors, directors and creators.</span></p>
-        <p class="big-word" aria-hidden="true">Writer</p>
-      </div>
-
-      <div class="panel p-lead" data-depth="14">
-        <p><span data-l="ja">雑誌、Webメディア等において、インタビュー・執筆を担当。俳優、映画監督、クリエイター、経営者まで、幅広く取材を行っています。</span><span data-l="en">Writing for magazines and web media, interviewing actors, film directors, creators and business leaders.</span></p>
-        <p class="stat"><b class="count" data-to="{{ works | size }}">0</b><span><span data-l="ja">掲載実績（抜粋）</span><span data-l="en">selected works</span></span></p>
-        <p class="stat"><b>2004</b><span><span data-l="ja">フリーとして独立</span><span data-l="en">went freelance</span></span></p>
-      </div>
-
-      <div class="panel p-photos" data-depth="22" aria-hidden="true">
-        <span class="clip"></span>
-        {%- assign a = works | where: "category", "directors" | first -%}
-        {%- assign b = works | where: "category", "actors" | first -%}
-        {%- assign c = works | where: "category", "magazine" | first -%}
-        <img class="ph ph1" src="{{ a.image }}" alt="">
-        <img class="ph ph2" src="{{ b.image }}" alt="">
-        <img class="ph ph3" src="{{ c.image }}" alt="">
-      </div>
-
-      <div class="panel p-year" data-depth="10">
-        <p class="year-label">Interviews</p>
-        <p class="year-big">Film<br>Drama<br>Culture</p>
-        <div class="dots" aria-hidden="true">{% for i in (1..28) %}<i></i>{% endfor %}</div>
-      </div>
-
-      <div class="panel p-latest" data-depth="5">
-        <div class="latest-head"><span>LATEST WORKS</span><a href="#works"><span data-l="ja">すべて見る</span><span data-l="en">View all</span> →</a></div>
-        <ul>
-        {%- for cat in cats -%}
-          {%- assign w = works | where: "category", cat.id | first -%}
-          {%- if w -%}
-          <li><a href="{{ w.url }}" target="_blank" rel="noopener"><span class="lt">{{ w.title }}</span><span class="lc"><span data-l="ja">{{ cat.label }}</span><span data-l="en">{{ cat.en }}</span></span></a></li>
-          {%- endif -%}
-        {%- endfor -%}
-        </ul>
-      </div>
-
-    </div>
+<!-- intro -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-l"></div><div class="intro-r"></div>
+  <div class="intro-words">
+    <p class="iw-top"><span data-l="ja">ことばを</span><span data-l="en">Words that</span></p>
+    <p class="iw-main"><span data-l="ja">聞く</span><span data-l="en">Listen</span><i></i><span data-l="ja">届ける</span><span data-l="en">Deliver</span></p>
   </div>
-  <p class="scroll-cue" aria-hidden="true">Scroll</p>
-</section>
-
-<!-- ===== Marquee ===== -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    {%- for round in (1..2) -%}
-    {%- for g in site.data.interviewees -%}
-      {%- assign nj = g.names | split: "／" -%}{%- assign ne = g.names_en | split: "／" -%}
-      {%- for n in nj limit: 8 -%}<span><span data-l="ja">{{ n }}</span><span data-l="en">{{ ne[forloop.index0] }}</span></span><i>✳︎</i>{%- endfor -%}
-    {%- endfor -%}
-    {%- endfor -%}
-  </div>
+  <p class="intro-foot">TAKAHIRO TOMARI Portfolio</p>
 </div>
 
-<!-- ===== Works ===== -->
+<!-- hero -->
+<header class="hero" id="top">
+  <div class="hero-half hero-l">
+    {%- for w in directors limit: 3 -%}<img class="slide s{{ forloop.index }}" src="{{ w.image }}" alt="">{%- endfor -%}
+  </div>
+  <div class="hero-half hero-r">
+    {%- for w in actors limit: 3 -%}<img class="slide s{{ forloop.index }}" src="{{ w.image }}" alt="">{%- endfor -%}
+  </div>
+  <div class="hero-title">
+    <p class="lb lb-coral lb-s"><span data-l="ja">ライター／インタビュアー</span><span data-l="en">WRITER / INTERVIEWER</span></p>
+    <h1 class="lb lb-coral lb-xl"><span data-l="ja">泊 貴洋</span><span data-l="en">Takahiro Tomari</span></h1>
+    <p class="lb lb-white lb-m"><span data-l="ja">TAKAHIRO TOMARI Portfolio</span><span data-l="en">泊 貴洋 Portfolio</span></p>
+  </div>
+  <div class="hero-tag">
+    <p class="lb lb-coral lb-s"><span data-l="ja">ことばを</span><span data-l="en">Words that</span></p>
+    <p class="lb lb-coral lb-l"><span data-l="ja">聞く</span><span data-l="en">Listen</span> <i></i> <span data-l="ja">届ける</span><span data-l="en">Deliver</span></p>
+  </div>
+  <div class="hero-band">
+    <div class="band band-l"><div class="band-track">{% for i in (1..6) %}<span data-l="ja">インタビュー</span><span data-l="en">Interviews</span><b>—</b><span data-l="ja">取材</span><span data-l="en">Reporting</span><b>—</b><span data-l="ja">執筆</span><span data-l="en">Writing</span><b>—</b><span data-l="ja">編集</span><span data-l="en">Editing</span><b>—</b>{% endfor %}</div></div>
+    <div class="band band-r"><div class="band-track">{% for i in (1..6) %}<span data-l="ja">映画</span><span data-l="en">Film</span><b>—</b><span data-l="ja">ドラマ</span><span data-l="en">TV drama</span><b>—</b><span data-l="ja">CM・広告</span><span data-l="en">Advertising</span><b>—</b><span data-l="ja">カルチャー</span><span data-l="en">Culture</span><b>—</b><span data-l="ja">エンタメビジネス</span><span data-l="en">Entertainment business</span><b>—</b>{% endfor %}</div></div>
+  </div>
+</header>
+
+<!-- bottom bar -->
+<nav class="bar" id="bar">
+  <a class="bar-logo" href="#top">TAKAHIRO TOMARI</a>
+  <div class="bar-links">
+    <a href="#message"><span data-l="ja">想い</span><span data-l="en">Message</span></a>
+    <a href="#works"><span data-l="ja">実績</span><span data-l="en">Works</span></a>
+    <a href="#profile"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
+    <a href="#interviewees"><span data-l="ja">取材相手</span><span data-l="en">Interviewees</span></a>
+    <button class="lang" id="lang" type="button" aria-label="日本語 / English"><span class="lj">JP</span><span class="le">EN</span></button>
+    <a class="bar-cta" href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<main>
+<!-- message -->
+<section class="message" id="message">
+  <div class="msg-inner">
+    <h2 class="h2 reveal"><span class="h2-en">Message</span><span class="h2-ja" data-l="ja">想い</span></h2>
+    <div class="msg-body">
+      <p class="reveal"><span data-l="ja">ことばを<mark class="mk-blue">「聞き」</mark>、<mark class="mk-coral">「届ける」</mark>。</span><span data-l="en">To <mark class="mk-blue">listen</mark>, and to <mark class="mk-coral">deliver</mark>.</span></p>
+      <p class="reveal"><span data-l="ja">雑誌、Webメディア等において、インタビュー・執筆を担当。<br><mark>映画・ドラマ・カルチャー領域</mark>を中心に、<br>俳優、映画監督、クリエイター、経営者まで、<br><mark>幅広く取材</mark>を行っています。</span><span data-l="en">I write interviews and features for magazines and web media.<br>Focusing on <mark>film, TV drama and culture</mark>,<br>I talk with actors, film directors, creators and business leaders —<br><mark>a wide range of people</mark>.</span></p>
+      <p class="reveal"><span data-l="ja">現場で交わされた言葉の温度を、<br>できるだけそのまま、<mark class="mk-coral">読む人に届ける</mark>こと。</span><span data-l="en">My aim is to carry the warmth of words spoken on set<br>as faithfully as I can, and <mark class="mk-coral">deliver it to readers</mark>.</span></p>
+    </div>
+    <figure class="msg-photo reveal"><img src="{{ mags[0].image }}" alt="" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- roles: stacked sticky panels -->
+<section class="roles" aria-label="Fields">
+  <div class="role" style="--bg:#ab9fcb">
+    <p class="role-kick"><span data-l="ja">ことばを</span><span data-l="en">Words that</span><b><span data-l="ja">聞く</span><span data-l="en">listen</span></b></p>
+    <figure><img src="{{ actors[0].image }}" alt="" loading="lazy"><span class="chip-sq" style="background:#e48b7d"></span></figure>
+    <h3><span class="role-en">Actors</span><span class="role-ja" data-l="ja">俳優・タレント</span></h3>
+  </div>
+  <div class="role" style="--bg:#5fa463">
+    <p class="role-kick"><span data-l="ja">ことばを</span><span data-l="en">Words that</span><b><span data-l="ja">聞く</span><span data-l="en">listen</span></b></p>
+    <figure><img src="{{ directors[3].image }}" alt="" loading="lazy"><span class="chip-sq" style="background:#d9b352"></span></figure>
+    <h3><span class="role-en">Film Directors</span><span class="role-ja" data-l="ja">映画監督</span></h3>
+  </div>
+  <div class="role" style="--bg:#6fa3bd">
+    <p class="role-kick"><span data-l="ja">ことばを</span><span data-l="en">Words that</span><b><span data-l="ja">届ける</span><span data-l="en">deliver</span></b></p>
+    <figure><img src="{{ cms[1].image }}" alt="" loading="lazy"><span class="chip-sq" style="background:#f39a4b"></span></figure>
+    <h3><span class="role-en">Commercials</span><span class="role-ja" data-l="ja">CM・広告</span></h3>
+  </div>
+  <div class="role" style="--bg:#e48b7d">
+    <p class="role-kick"><span data-l="ja">ことばを</span><span data-l="en">Words that</span><b><span data-l="ja">届ける</span><span data-l="en">deliver</span></b></p>
+    <figure class="tall"><img src="{{ books[1].image }}" alt="" loading="lazy"><span class="chip-sq" style="background:#0e2f4f"></span></figure>
+    <h3><span class="role-en">Magazines &amp; Books</span><span class="role-ja" data-l="ja">雑誌・書籍</span></h3>
+  </div>
+</section>
+
+<!-- works -->
 <section class="works" id="works">
   <div class="wrap">
-    <div class="head reveal">
-      <h2 class="display">Works</h2>
-      <p class="head-ja"><span data-l="ja">実績</span><span data-l="en">Articles are written in Japanese.</span></p>
-    </div>
-    <div class="tabs reveal" role="tablist">
-      <button class="tab is-active" data-filter="all"><span data-l="ja">すべて</span><span data-l="en">All</span><em>{{ works | size }}</em></button>
-      {%- for c in cats -%}
+    <h2 class="h2 reveal"><span class="h2-en">Works</span><span class="h2-ja"><span data-l="ja">実績</span><span data-l="en">Articles are in Japanese</span></span></h2>
+    <div class="filter reveal">
+      <p class="filter-label"><span data-l="ja">カテゴリで絞り込む</span><span data-l="en">Filter by category</span></p>
+      <div class="tabs">
+        <button class="tab is-active" data-filter="all"><span data-l="ja">すべて</span><span data-l="en">All</span><em>{{ works | size }}</em></button>
+        {%- for c in cats -%}
         {%- assign n = works | where: "category", c.id | size -%}
         <button class="tab" data-filter="{{ c.id }}"><span data-l="ja">{{ c.label }}</span><span data-l="en">{{ c.en }}</span><em>{{ n }}</em></button>
-      {%- endfor -%}
+        {%- endfor -%}
+      </div>
     </div>
 
     {%- for c in cats -%}
     {%- assign items = works | where: "category", c.id -%}
     <div class="group" data-cat="{{ c.id }}">
-      <h3 class="group-title reveal"><span class="group-en">{{ c.en }}</span><span class="group-ja" data-l="ja">{{ c.label }}</span><span class="group-n">{{ items.size }}</span></h3>
-      <div class="grid grid-{{ c.shape }}">
+      <h3 class="group-title reveal"><span class="gt-box"><span data-l="ja">{{ c.label }}</span><span data-l="en">{{ c.en }}</span></span><span class="gt-en" data-l="ja">{{ c.en }}</span><span class="gt-n">{{ items.size }}</span></h3>
+      <div class="tiles">
         {%- for w in items -%}
         {%- assign men = "" -%}
         {%- for m in site.data.media -%}{%- if m.ja == w.media -%}{%- assign men = m.en -%}{%- endif -%}{%- endfor -%}
-        <a class="card reveal{% if forloop.index > 8 %} is-extra{% endif %}" href="{{ w.url }}" target="_blank" rel="noopener">
-          <div class="thumb shape-{{ c.shape }}"><img src="{{ w.image }}" alt="" loading="lazy"></div>
-          {%- if w.media -%}<p class="meta"><span data-l="ja">{{ w.media }}</span><span data-l="en">{% if men != "" %}{{ men }}{% else %}{{ w.media }}{% endif %}</span>{% if w.date %} · {{ w.date }}{% endif %}</p>{%- endif -%}
-          <p class="title">{{ w.title }}</p>
-          {%- if w.note -%}<p class="note">{{ w.note }}</p>{%- endif -%}
+        <a class="tile reveal shape-{{ c.shape }}{% if forloop.index > 8 %} is-extra{% endif %}" href="{{ w.url }}" target="_blank" rel="noopener">
+          <span class="tile-play" aria-hidden="true"></span>
+          <span class="tile-img"><img src="{{ w.image }}" alt="" loading="lazy"></span>
+          <span class="tile-txt">
+            {%- if w.media -%}<span class="tile-media"><span data-l="ja">{{ w.media }}</span><span data-l="en">{% if men != "" %}{{ men }}{% else %}{{ w.media }}{% endif %}</span></span>{%- endif -%}
+            <span class="tile-title">{{ w.title }}</span>
+            {%- if w.note -%}<span class="tile-note">{{ w.note }}</span>{%- endif -%}
+          </span>
         </a>
         {%- endfor -%}
       </div>
@@ -139,61 +152,65 @@ layout: null
   </div>
 </section>
 
-<!-- ===== Profile ===== -->
+<!-- profile -->
 <section class="profile" id="profile">
   <div class="wrap profile-inner">
-    <h2 class="display reveal">Profile</h2>
-    <div class="profile-body">
-      <p class="profile-lead reveal"><span data-l="ja">雑誌、Webメディア等において、インタビュー・執筆を担当。映画・ドラマ・カルチャー領域を中心に、俳優、映画監督、クリエイター、経営者まで幅広く取材を行っています。</span><span data-l="en">Takahiro Tomari writes interviews and features for magazines and web media. Focusing on film, TV drama and culture, he has interviewed a wide range of people, from actors and film directors to creators and business leaders.</span></p>
+    <h2 class="h2 reveal"><span class="h2-en">Profile</span><span class="h2-ja" data-l="ja">プロフィール</span></h2>
+    <div class="pf-card reveal">
+      <p class="lb lb-blue lb-s"><span data-l="ja">ライター／インタビュアー</span><span data-l="en">Writer / Interviewer</span></p>
+      <p class="pf-name"><span data-l="ja">泊 貴洋</span><span data-l="en">Takahiro Tomari</span><small><span data-l="ja">Takahiro Tomari</span><span data-l="en">泊 貴洋</span></small></p>
       <ol class="timeline">
-        <li class="reveal"><span class="tl-y">Early</span><span><span data-l="ja">雑誌『演劇ぶっく』（現・えんぶ）の編集者として、演劇と映画の学校「ENBUゼミナール」の立ち上げに参加</span><span data-l="en">Editor at the theater magazine Engeki Book (now Enbu); helped launch ENBU Seminar, a school for theater and film</span></span></li>
-        <li class="reveal"><span class="tl-y">1999</span><span><span data-l="ja">映画雑誌『ピクトアップ』の創刊に携わる</span><span data-l="en">Joined the launch of the film magazine Pictup</span></span></li>
-        <li class="reveal"><span class="tl-y">2004</span><span><span data-l="ja">フリーのライター／インタビュアーとして独立</span><span data-l="en">Went freelance as a writer and interviewer</span></span></li>
-        <li class="reveal"><span class="tl-y">Now</span><span><span data-l="ja">日経エンタテインメント！、キネマ旬報ほか、雑誌・Webで取材・執筆</span><span data-l="en">Writes for Nikkei Entertainment!, Kinema Junpo and other magazines and websites</span></span></li>
+        <li><span class="tl-y">Early</span><span><span data-l="ja">雑誌『演劇ぶっく』（現・えんぶ）の編集者として、演劇と映画の学校「ENBUゼミナール」の立ち上げに参加</span><span data-l="en">Editor at the theater magazine Engeki Book (now Enbu); helped launch ENBU Seminar, a school for theater and film</span></span></li>
+        <li><span class="tl-y">1999</span><span><span data-l="ja">映画雑誌『ピクトアップ』の創刊に携わる</span><span data-l="en">Joined the launch of the film magazine Pictup</span></span></li>
+        <li><span class="tl-y">2004</span><span><span data-l="ja">フリーのライター／インタビュアーとして独立</span><span data-l="en">Went freelance as a writer and interviewer</span></span></li>
+        <li><span class="tl-y">Now</span><span><span data-l="ja">日経エンタテインメント！、キネマ旬報ほか、雑誌・Webで取材・執筆</span><span data-l="en">Writes for Nikkei Entertainment!, Kinema Junpo and other magazines and websites</span></span></li>
       </ol>
+      <div class="pf-stats">
+        <p><b class="count" data-to="{{ works | size }}">0</b><span><span data-l="ja">掲載実績（抜粋）</span><span data-l="en">selected works</span></span></p>
+        <p><b class="count" data-to="{{ site.data.interviewees | map: 'names' | join: '／' | split: '／' | size }}">0</b><span><span data-l="ja">主な取材相手</span><span data-l="en">notable interviewees</span></span></p>
+        <p><b>2004</b><span><span data-l="ja">フリーとして独立</span><span data-l="en">went freelance</span></span></p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ===== Interviewees ===== -->
+<!-- interviewees -->
 <section class="interviewees" id="interviewees">
   <div class="wrap">
-    <div class="head reveal">
-      <h2 class="display">Interviewees</h2>
-      <p class="head-ja"><span data-l="ja">主な取材相手（敬称略／順不同／すべて掲載実績に基づく）</span><span data-l="en">Selected people interviewed, all from published work</span></p>
-    </div>
+    <h2 class="h2 reveal"><span class="h2-en">Interviewees</span><span class="h2-ja"><span data-l="ja">主な取材相手（敬称略／順不同）</span><span data-l="en">Selected, from published work</span></span></h2>
     <div class="iv-grid">
       {%- for g in site.data.interviewees -%}
       {%- assign nj = g.names | split: "／" -%}{%- assign ne = g.names_en | split: "／" -%}
-      <div class="iv reveal">
-        <h3><span class="group-en">{{ g.en }}</span><span data-l="ja">{{ g.label }}</span></h3>
-        <ul class="chips">{% for n in nj %}<li><span data-l="ja">{{ n }}</span><span data-l="en">{{ ne[forloop.index0] }}</span></li>{% endfor %}<li class="chip-more"><span data-l="ja">ほか多数</span><span data-l="en">and many more</span></li></ul>
+      <div class="iv reveal iv-{{ forloop.index }}">
+        <h3><span class="gt-box"><span data-l="ja">{{ g.label }}</span><span data-l="en">{{ g.en }}</span></span></h3>
+        <ul class="names">{% for n in nj %}<li><span data-l="ja">{{ n }}</span><span data-l="en">{{ ne[forloop.index0] }}</span></li>{% endfor %}<li class="more-names"><span data-l="ja">ほか多数</span><span data-l="en">and many more</span></li></ul>
       </div>
       {%- endfor -%}
     </div>
   </div>
 </section>
 
-<!-- ===== Contact ===== -->
+<!-- contact -->
 <section class="contact" id="contact">
   <div class="wrap contact-inner">
     <div class="reveal">
-      <h2 class="display">Contact</h2>
+      <h2 class="h2"><span class="h2-en">Contact</span><span class="h2-ja" data-l="ja">お問い合わせ</span></h2>
       <p class="contact-text"><span data-l="ja">取材・執筆のご依頼、ご相談など、お気軽にお問い合わせください。</span><span data-l="en">For interview and writing requests, please get in touch.</span></p>
     </div>
     <form action="https://formspree.io/f/mjgppkvn" method="POST" class="contact-form reveal">
       <label><span data-l="ja">お名前</span><span data-l="en">Name</span><input type="text" id="f-name" name="name" required></label>
       <label><span data-l="ja">メールアドレス</span><span data-l="en">Email</span><input type="email" id="f-email" name="email" required placeholder="example@gmail.com"></label>
       <label><span data-l="ja">件名</span><span data-l="en">Subject</span><input type="text" id="f-subject" name="subject" required></label>
-      <label><span data-l="ja">メッセージ</span><span data-l="en">Message</span><textarea id="f-message" name="message" rows="7" required></textarea></label>
-      <button type="submit" class="send"><span data-l="ja">送信する</span><span data-l="en">Send</span> <i>→</i></button>
+      <label><span data-l="ja">メッセージ</span><span data-l="en">Message</span><textarea id="f-message" name="message" rows="6" required></textarea></label>
+      <button type="submit" class="send"><span data-l="ja">送信する</span><span data-l="en">Send</span></button>
     </form>
   </div>
 </section>
+</main>
 
 <footer class="footer">
-  <p class="footer-big" aria-hidden="true">TAKAHIRO TOMARI</p>
-  <p>© Takahiro Tomari</p>
+  <p class="ft-logo">TAKAHIRO TOMARI</p>
+  <p class="ft-c">© Takahiro Tomari</p>
 </footer>
 
 <script>
@@ -201,45 +218,45 @@ layout: null
   const root=document.documentElement;
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  // intro
+  const intro=document.getElementById('intro');
+  const endIntro=()=>{root.classList.add('ready');setTimeout(()=>intro.remove(),1400)};
+  if(reduce) { intro.remove(); root.classList.add('ready'); }
+  else { requestAnimationFrame(()=>root.classList.add('intro-on')); setTimeout(endIntro,1900); intro.addEventListener('click',endIntro); }
+
   // language
   document.getElementById('lang').addEventListener('click',()=>{
-    root.lang = root.lang==='en' ? 'ja' : 'en';
+    root.lang=root.lang==='en'?'ja':'en';
     try{localStorage.setItem('lang',root.lang)}catch(e){}
   });
 
   // tabs + more
   const tabs=document.querySelectorAll('.tab'), groups=document.querySelectorAll('.group');
+  const showAll=g=>g.querySelectorAll('.reveal').forEach(r=>r.classList.add('in'));
   tabs.forEach(t=>t.addEventListener('click',()=>{
     tabs.forEach(x=>x.classList.remove('is-active')); t.classList.add('is-active');
     const f=t.dataset.filter;
-    groups.forEach(g=>{const show=f==='all'||g.dataset.cat===f; g.hidden=!show; g.classList.toggle('is-open',f!=='all'&&show); g.querySelectorAll('.reveal').forEach(r=>r.classList.add('in'));});
+    groups.forEach(g=>{const s=f==='all'||g.dataset.cat===f; g.hidden=!s; g.classList.toggle('is-open',f!=='all'&&s); if(s)showAll(g);});
   }));
-  document.querySelectorAll('.more').forEach(b=>b.addEventListener('click',()=>{const g=b.closest('.group');g.classList.add('is-open');g.querySelectorAll('.reveal').forEach(r=>r.classList.add('in'));}));
+  document.querySelectorAll('.more').forEach(b=>b.addEventListener('click',()=>{const g=b.closest('.group');g.classList.add('is-open');showAll(g);}));
 
-  // scroll reveal
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.setProperty('--d',(i%4)*70+'ms');io.observe(el)});
+  // reveal on scroll
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.setProperty('--d',(i%4)*80+'ms');io.observe(el)});
 
   // count up
-  document.querySelectorAll('.count').forEach(el=>{
-    const to=+el.dataset.to; if(reduce){el.textContent=to;return}
-    let s=null; const step=t=>{s??=t; const p=Math.min((t-s)/1400,1); el.textContent=Math.round(to*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(step)};
-    setTimeout(()=>requestAnimationFrame(step),700);
-  });
+  const cio=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting)return; cio.unobserve(e.target);
+    const el=e.target,to=+el.dataset.to; if(reduce){el.textContent=to;return}
+    let s=null; const step=t=>{if(s===null)s=t; const p=Math.min((t-s)/1300,1); el.textContent=Math.round(to*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(step)};
+    requestAnimationFrame(step);
+  }),{threshold:.6});
+  document.querySelectorAll('.count').forEach(el=>cio.observe(el));
 
-  // parallax on the hero board
-  const board=document.getElementById('board'), panels=board.querySelectorAll('[data-depth]');
-  if(!reduce && matchMedia('(pointer:fine)').matches){
-    board.closest('.hero').addEventListener('pointermove',e=>{
-      const r=board.getBoundingClientRect(), x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
-      panels.forEach(p=>{const d=+p.dataset.depth; p.style.setProperty('--px',(-x*d)+'px'); p.style.setProperty('--py',(-y*d)+'px');});
-    });
-  }
-
-  // top bar state
-  const top=document.querySelector('.top');
-  addEventListener('scroll',()=>top.classList.toggle('is-scrolled',scrollY>30),{passive:true});
-  requestAnimationFrame(()=>root.classList.add('ready'));
+  // bar accent follows the half you are in
+  const bar=document.getElementById('bar');
+  const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)bar.dataset.tone=e.target.dataset.tone||'blue'}),{rootMargin:'-45% 0px -45% 0px'});
+  document.querySelectorAll('section, header.hero').forEach((s,i)=>{s.dataset.tone=i%2?'coral':'blue';sio.observe(s)});
 }
 </script>
 </body>
