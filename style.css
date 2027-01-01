@@ -262,3 +262,24 @@ mark.mk-coral{background-image:linear-gradient(var(--coral),var(--coral));color:
 /* safety: never leave the intro covering the page */
 .intro{animation:intro-off 0s 6s forwards}
 @keyframes intro-off{to{visibility:hidden;pointer-events:none}}
+
+/* ---- tiles: image box and text never overlap ---- */
+.tile,.shape-tall.tile{aspect-ratio:auto;justify-content:flex-start;padding:34px 18px 18px}
+.tile-img{flex:none;display:block;padding:0}
+.tile-img img,.shape-wide .tile-img img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:16/10;object-fit:cover}
+.shape-tall .tile-img img{width:62%;margin:0 auto;aspect-ratio:3/4;object-fit:cover}
+.tile-txt{margin-top:14px}
+
+/* ---- even spacing between sections ---- */
+:root{--sec:96px}
+.message,.works,.profile,.interviewees,.contact{padding:var(--sec) 0}
+.group{margin-bottom:64px}
+.group:last-child{margin-bottom:0}
+.filter{margin-bottom:56px}
+.h2{margin-bottom:36px}
+.msg-body p:last-child{margin-bottom:0}
+.footer{padding:56px 20px 40px}
+@media (max-width:720px){
+  :root{--sec:72px}
+  .tile,.shape-tall.tile{padding:28px 12px 14px}
+}
