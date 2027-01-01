@@ -1,0 +1,398 @@
+# ============================================================
+#  実績（WORKS）の一覧
+#  新しい実績は、同じカテゴリの一番上に次の形で足してください。
+#  上にあるものほど新しい扱いで、ページの先頭に並びます。
+#
+#  - category: actors      # actors / directors / cm / magazine / book / etc
+#    title: "記事のタイトル"
+#    url: "https://..."
+#    image: images/actor_16.jpg   # images フォルダに入れた画像
+#    media: "日経クロストレンド"  # 掲載媒体（なくても可）
+#    note: "担当内容（雑誌・書籍のみ。なくても可）"
+#    date: 2027-01        # 掲載月（なくても可）
+#
+#  categories の並びと見出しは _data/categories.yml で変えられます。
+# ============================================================
+
+
+# ---------- actors ----------
+- category: actors
+  title: "日曜劇場は車いすラグビー 堤真一・山田裕貴・有村架純が伝えたいこと"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01374/00004/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
+  media: "日経クロストレンド"
+  image: images/actor_13.jpg
+- category: actors
+  title: "志田未来 あの「女王」に学んだ大切なこと"
+  url: "https://abc-magazine.asahi.co.jp/post-77292/"
+  media: "ABCマガジン"
+  image: images/actor_14.jpg
+- category: actors
+  title: "志田未来の葛藤と推し活「私、“カワイイ”でできているんです」"
+  url: "https://abc-magazine.asahi.co.jp/post-77639/"
+  media: "ABCマガジン"
+  image: images/actor_15.jpg
+- category: actors
+  title: "豊嶋花インタビュー 王道の胸キュンドラマは非リアルだからこそ楽しめる"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01344/00005/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
+  media: "日経クロストレンド"
+  image: images/actor_01.jpg
+- category: actors
+  title: "上坂樹里 3度目の挑戦で朝ドラを射止めた20歳"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01325/00005/?i_cid=nbpnxr_author"
+  media: "日経クロストレンド"
+  image: images/actor_02.jpg
+- category: actors
+  title: "『スキャンダルイブ』柴咲コウ＆川口春奈が語る芸能界の裏側と変化"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00172/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/actor_03.jpg
+- category: actors
+  title: "のん 復讐劇のダークヒロインに初挑戦「曲げずに貫いたから今がある」"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00166/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/actor_04.jpg
+- category: actors
+  title: "映画『90メートル』への主演で脚光を浴びる山時聡真のタレントパワーを徹底解析！"
+  url: "https://tpranking.com/next-santokisoma"
+  media: "タレントパワーランキング"
+  image: images/actor_05.jpg
+- category: actors
+  title: "及川光博×手越祐也 21年ぶり主演＆7年ぶり復帰で“ゲイカップル”に"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00165/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/actor_06.jpg
+- category: actors
+  title: "俳優として大躍進、M!LK「紅白」初出場も！山中柔太朗のタレントパワーを徹底解析"
+  url: "https://tpranking.com/next-yamanakajyutaro"
+  media: "タレントパワーランキング"
+  image: images/actor_07.jpg
+- category: actors
+  title: "成宮寛貴が8年ぶり俳優復帰 その心境の変化とは？"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00124/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/actor_08.jpg
+- category: actors
+  title: "大作主演続く山﨑賢人 面白いと思えるものをやらせてもらえる幸せ"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00094/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/actor_09.jpg
+- category: actors
+  title: "杉野遥亮 GP帯ドラマ初主演で感じる“自由”になってきた自分自身"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00063/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/actor_10.jpg
+- category: actors
+  title: "影山優佳 家族との思い出はキャンプ場！ 「トリケラトプスがトリケラトプス過ぎて…」"
+  url: "https://abc-magazine.asahi.co.jp/post-56890/"
+  media: "ABCマガジン"
+  image: images/actor_11.jpg
+- category: actors
+  title: "板谷由夏が「食らいついていかないと」と感じた桐谷健太の佇まいとは・・・"
+  url: "https://abc-magazine.asahi.co.jp/post-50535/"
+  media: "ABCマガジン"
+  image: images/actor_12.jpg
+
+# ---------- directors ----------
+- category: directors
+  title: "田口トモロヲ✕宮藤官九郎が青春映画で描くパンク精神"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00112/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/director_13.jpg
+- category: directors
+  title: "『90メートル』中川駿 ポジティブな演出でヤングケアラー問題伝える"
+  url: "https://xtrend.nikkei.com/atcl/contents/watch/00013/02845/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
+  media: "日経クロストレンド"
+  image: images/director_01.jpg
+- category: directors
+  title: "『恋愛裁判』アイドル業界の構造や人間の尊厳に鋭く迫る深田監督最新作"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00016/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/director_02.jpg
+- category: directors
+  title: "映画『国宝』をヒットに導いた李相日監督が語る「全てそろえる」を貫く力"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01279/00003/?i_cid=nbpnxr_child"
+  media: "日経クロストレンド"
+  image: images/director_03.jpg
+- category: directors
+  title: "行定勲監督がスピッツの名曲『楓』を映画化 「遠慮」が生むすれ違い"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00013/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/director_04.jpg
+- category: directors
+  title: "『秒速5センチメートル』奥山由之監督が語る「実写」の醍醐味"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00010/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/director_05.jpg
+- category: directors
+  title: "三宅唱『旅と日々』つげ義春作品を映画化 特別な時間生む"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00008/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/director_06.jpg
+- category: directors
+  title: "話題の『遠い山なみの光』 カズオ・イシグロ作品を石川慶監督が映画化"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00002/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/director_07.jpg
+- category: directors
+  title: "短編映画×バラエティ？ 新恋愛系番組『セフレと恋人の境界線』とは"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00001/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/director_08.jpg
+- category: directors
+  title: "不倫は人生が終わるほどのことなの？ 『窓辺にて』今泉力哉監督の「悪」とされているものへの問いかけ"
+  url: "https://shueisha.online/articles/-/69406"
+  media: "集英社オンライン"
+  image: images/director_09.jpg
+- category: directors
+  title: "向田邦子『阿修羅のごとく』、是枝監督が「断らなかった」ワケ"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00112/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/director_10.jpg
+- category: directors
+  title: "横浜聡子監督 ベルリン映画祭特別表彰作『海辺へ行く道』"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00126/?i_cid=nbpnxr_author"
+  media: "日経クロストレンド"
+  image: images/director_11.jpg
+- category: directors
+  title: "「何より根性がある」橋本環奈を主演に。青春ループ・ホラー『カラダ探し』羽住英一郎監督が目指した新しい怖さ"
+  url: "https://shueisha.online/articles/-/63700"
+  media: "集英社オンライン"
+  image: images/director_12.jpg
+
+# ---------- cm ----------
+- category: cm
+  title: "日経エンタテインメント！ CMフォーカス「目黒蓮起用で認知度を大幅上昇 モトローラ、日本独自CM展開の裏側」"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00140/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
+  media: "日経クロストレンド"
+  image: images/cm_01.jpg
+- category: cm
+  title: "目黒蓮起用で認知度を大幅上昇 モトローラ、日本独自CM展開の裏側"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00141/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
+  media: "日経クロストレンド"
+  image: images/cm_02.jpg
+- category: cm
+  title: "マツケン、西川貴教… PARCO、テレビCM＆デジタル展開のつくり方"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00138/?i_cid=nbpnxr_child"
+  media: "日経クロストレンド"
+  image: images/cm_03.jpg
+- category: cm
+  title: "PARCOグランバザールCM 最新技術生かして三谷幸喜文楽新作と連動"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00139/?i_cid=nbpnxr_child"
+  media: "日経クロストレンド"
+  image: images/cm_04.jpg
+- category: cm
+  title: "旭化成のテレビCM SNSで反響のクリエイティブの裏側"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00136/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/cm_05.jpg
+- category: cm
+  title: "CM「はみだせ！うみだせ！旭化成」 コネクテッドTVは高齢層にも効果的"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00137/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/cm_06.jpg
+- category: cm
+  title: "鈴木亮平起用の日産CM 急きょ決まった「インパクトのある企画から」"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00134/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/cm_07.jpg
+- category: cm
+  title: "日産がCMランキングで自動車最上位 「“やっちゃえ”NISSAN」継続理由"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00135/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/cm_08.jpg
+- category: cm
+  title: "テレビCMに芦田愛菜起用のエース 求人応募も前年の26％増に"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00132/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/cm_09.jpg
+- category: cm
+  title: "芦田愛菜起用テレビCMが奏功 カバンのエース、多様性と親しみへの戦略"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00133/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/cm_10.jpg
+
+# ---------- magazine ----------
+- category: magazine
+  title: "キネマ旬報 2026年6月号"
+  url: "https://www.kinejunshop.com/items/144743872"
+  image: images/magazine_07.jpg
+  note: "『箱の中の羊』是枝裕和監督インタビューを担当"
+- category: magazine
+  title: "日経エンタテインメント！2026年6月号"
+  url: "https://project.nikkeibp.co.jp/ent/monthly/2026/06/"
+  image: images/magazine_08.jpg
+  note: "俳優特集で新井順子プロデューサー（TBSスパークル）へのインタビューを担当"
+- category: magazine
+  title: "日経エンタテインメント！2026年5月号"
+  url: "https://project.nikkeibp.co.jp/ent/monthly/2026/05/"
+  image: images/magazine_01.jpg
+  note: "『GIFT』鼎談 堤真一×山田裕貴×有村架純、テレビ局の「AI戦略」最前線を担当"
+- category: magazine
+  title: "日経エンタテインメント！2026年4月号"
+  url: "https://project.nikkeibp.co.jp/ent/monthly/2026/04/"
+  image: images/magazine_02.jpg
+  note: "特集「広告・CM最前線2026」のCM総合研究所、サントリー、曽原剛氏などを担当"
+- category: magazine
+  title: "キネマ旬報 2026年4月号"
+  url: "https://www.kinejunshop.com/items/137549618"
+  image: images/magazine_03.jpg
+  note: "映画『90メートル』山時聡真×中川駿 対談を担当"
+- category: magazine
+  title: "日経エンタテインメント！2026年3月号"
+  url: "https://project.nikkeibp.co.jp/ent/monthly/2026/03/"
+  image: images/magazine_04.jpg
+  note: "豊嶋花、西麻美氏のインタビューを担当"
+- category: magazine
+  title: "日経エンタテインメント！2026年2月号"
+  url: "https://project.nikkeibp.co.jp/ent/monthly/2026/02/"
+  image: images/magazine_05.jpg
+  note: "上坂樹里、北谷賢治氏のインタビューを担当"
+- category: magazine
+  title: "日経エンタテインメント！2026年1月号"
+  url: "https://project.nikkeibp.co.jp/ent/monthly/2026/01/"
+  image: images/magazine_06.jpg
+  note: "「ヒットメーカー・オブ・ザ・イヤー」李相日監督（国宝）、坂田悠人氏（8番出口）らを担当"
+
+# ---------- book ----------
+- category: book
+  title: "映画監督への道"
+  url: "https://amzn.asia/d/0hi4sodi"
+  image: images/book_01.jpg
+  note: "雑誌「ピクトアップ」の同名連載10年分に新規取材を加えた映画監督40名の人物ドキュメント。山下敦弘、白石和彌、沖田修一、松居大悟、大九明子、武内英樹、永井聡らに取材"
+- category: book
+  title: "ゼロからの脚本術"
+  url: "https://amzn.asia/d/084XczJr"
+  image: images/book_02.jpg
+  note: "福田雄一、古沢良太、行定勲、髙橋泉、三木聡、園子温ら10名の映画監督や脚本家に、シナリオの着想や執筆の方法を聞いた書籍。ロングセラーとなり第3刷。中国で中国語版も発売"
+- category: book
+  title: "映画監督になる 06-07"
+  url: "https://amzn.asia/d/00g2b0Qo"
+  image: images/book_03.jpg
+  note: "山崎貴、三木聡、ケラリーノ・サンドロヴィッチほか、映画監督へのインタビュー集第3弾"
+- category: book
+  title: "映画監督になる ’05"
+  url: "https://amzn.asia/d/0gHhMtCJ"
+  image: images/book_04.jpg
+  note: "中島哲也、本広克行、北村龍平ほか、映画監督へのインタビュー集第2弾"
+- category: book
+  title: "映画監督になる ’04"
+  url: "https://amzn.asia/d/0aPrpiKe"
+  image: images/book_05.jpg
+  note: "行定勲、李相日、犬童一心ほか、映画監督へのインタビュー集第1弾"
+- category: book
+  title: "『TOKYO MER～走る緊急救命室～』 オフィシャルガイドブック"
+  url: "https://bookplus.nikkei.com/atcl/catalog/23/03/03/00703/"
+  image: images/book_06.jpg
+  note: "楽天、日清食品、セブン-イレブン、くら寿司、武田薬品、中村芝翫、ヤンマーなどを担当"
+- category: book
+  title: "新1冊まるごと佐藤可士和。"
+  url: "https://amzn.asia/d/0bejtPR3"
+  image: images/book_07.jpg
+  note: "楽天、日清食品、セブン-イレブン、くら寿司、武田薬品、中村芝翫、ヤンマーなどを担当"
+- category: book
+  title: "日経エンタテインメント！LDH 20th ANNIVERSARY SPECIAL「Circle of Dreams」"
+  url: "https://bookplus.nikkei.com/atcl/catalog/23/12/19/01185/"
+  image: images/book_08.jpg
+  note: "岩田剛典インタビュー、「活躍の場を広げるLDH俳優の育成術」などを担当"
+- category: book
+  title: "日経エンタテインメント！Z世代女優Special"
+  url: "https://bookplus.nikkei.com/atcl/catalog/22/11/07/00476/"
+  image: images/book_09.jpg
+  note: "豊嶋花、井本彩花インタビュー、「Z世代女優出演注目作品紹介」などを担当"
+
+# ---------- etc ----------
+- category: etc
+  title: "ヒットメーカーが新たな座組で届ける『田鎖ブラザーズ』"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00897/00070/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
+  media: "日経クロストレンド"
+  image: images/etc_19.jpg
+- category: etc
+  title: "令和のラブストーリー満足度ランキング 坂元裕二＆松たか子作品が高評価"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01344/00004/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
+  media: "日経クロストレンド"
+  image: images/etc_01.jpg
+- category: etc
+  title: "令和の恋愛映画No.1ヒット 『あの花～』制作者は“体験価値”を重視"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01344/00002/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
+  media: "日経クロストレンド"
+  image: images/etc_02.jpg
+- category: etc
+  title: "有料会員の6割が20代の新興動画サービス 無料動画世代が課金する理由"
+  url: "https://xtrend.nikkei.com/atcl/contents/watch/00013/02846/?i_cid=nbpnxr_author"
+  media: "日経クロストレンド"
+  image: images/etc_03.jpg
+- category: etc
+  title: "北谷賢司が明かす日本エンタメ界\"2033年\"へのロードマップ"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01305/00002/?n_cid=nbpnxr_twbn"
+  media: "日経クロストレンド"
+  image: images/etc_04.jpg
+- category: etc
+  title: "TBS Google WorkspaceをベースにAIを利活用 独自開発ツールも"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01342/00008/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
+  media: "日経クロストレンド"
+  image: images/etc_05.jpg
+- category: etc
+  title: "『紅白』『五輪』で活躍したNHKのAI技術と、正しい情報への使命"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01342/00007/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/etc_06.jpg
+- category: etc
+  title: "「テレ東AI委員会」の立役者たちが語る、守りと攻めの二刀流戦略"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01342/00006/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/etc_07.jpg
+- category: etc
+  title: "AI推進部により「業務効率化の成果が表れてきている」テレビ朝日"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01342/00005/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/etc_08.jpg
+- category: etc
+  title: "テレビ朝日 ロケ先でのCG合成など現場に則したAI開発でリード"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01342/00004/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/etc_09.jpg
+- category: etc
+  title: "「日テレAI」の立役者が語る驚きの機能と外販への道"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01342/00003/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/etc_10.jpg
+- category: etc
+  title: "フジテレビ「AI利活用委員会」が推進する「改革」の現在"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01342/00002/?i_cid=nbpnxr_parent"
+  media: "日経クロストレンド"
+  image: images/etc_11.jpg
+- category: etc
+  title: "TIFFCOM基調講演 ハリウッド映像化界隈で今、動いている日本IPは？"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01063/00026/?n_cid=nbpnxr_twbn"
+  media: "日経クロストレンド"
+  image: images/etc_12.jpg
+- category: etc
+  title: "TIFFCOMセミナー「国際共同製作」「アニメ」「テレビ局」の注力ポイントは？"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01063/00027/?n_cid=nbpnxr_twbn"
+  media: "日経クロストレンド"
+  image: images/etc_13.jpg
+- category: etc
+  title: "インディーゲームを映像化で世界へ ヒットとアート性両立の『８番出口』"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01279/00007/?n_cid=nbpnxr_twbn"
+  media: "日経クロストレンド"
+  image: images/etc_14.jpg
+- category: etc
+  title: "視聴者データから見えた『ちょっとだけエスパー』3つのキーワード"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01274/00005/?i_cid=nbpnxr_author"
+  media: "日経クロストレンド"
+  image: images/etc_15.jpg
+- category: etc
+  title: "日本の鬼才が世界を席巻している映画界 新時代のヒットメーカーの条件"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01207/00004/?i_cid=nbpnxr_author"
+  media: "日経クロストレンド"
+  image: images/etc_16.jpg
+- category: etc
+  title: "ドラマレビュー『アイのない恋人たち』第1話"
+  url: "https://abc-magazine.asahi.co.jp/post-14859/"
+  media: "ABCマガジン"
+  image: images/etc_17.jpg
+- category: etc
+  title: "ドラマレビュー『18歳、新妻、不倫します。』第1話"
+  url: "https://abc-magazine.asahi.co.jp/post-8916/"
+  media: "ABCマガジン"
+  image: images/etc_18.jpg
