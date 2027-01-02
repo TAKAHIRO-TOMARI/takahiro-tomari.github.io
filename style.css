@@ -174,8 +174,6 @@ mark.mk-coral{background-image:linear-gradient(var(--coral),var(--coral));color:
 .tile:hover .tile-img img{transform:scale(1.07) rotate(-1.5deg)}
 .tile:hover .tile-play{background:rgba(255,255,255,.35)}
 .tile.is-extra{display:none}
-.group.is-open .tile.is-extra{display:flex}
-.group.is-open .more{display:none}
 .more{display:block;margin:30px auto 0;background:var(--white);border:0;padding:12px 40px;font-weight:700;font-size:.88rem;cursor:pointer;box-shadow:0 1px 0 rgba(0,0,0,.08);transition:background .25s,color .25s}
 .more:hover{background:var(--coral);color:var(--white)}
 
@@ -332,3 +330,9 @@ mark.mk-coral{background-image:linear-gradient(var(--coral),var(--coral));color:
 @media (max-width:640px){.pf-stats-2{grid-template-columns:1fr 1fr}}
 .pf-stats b .count{font-size:inherit}
 .pf-stats b small,.pf-stats b small span{font-size:1rem}
+.more-row{display:flex;justify-content:center;gap:12px;margin-top:30px}
+.more-row .more{margin:0}
+.more-n{font-weight:700}
+.close-more{background:transparent;border:1px solid currentColor;padding:11px 28px;font-weight:700;font-size:.88rem;cursor:pointer;color:inherit;transition:background .25s,color .25s}
+.close-more:hover{background:var(--navy,#0e2f4f);color:var(--white)}
+.more[hidden],.close-more[hidden]{display:none}

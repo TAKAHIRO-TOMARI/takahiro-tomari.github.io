@@ -150,7 +150,10 @@ layout: null
         {%- endfor -%}
       </div>
       {%- if items.size > 8 -%}
-      <button class="more" type="button"><span data-l="ja">もっと見る（{{ items.size | minus: 8 }}件）</span><span data-l="en">Show {{ items.size | minus: 8 }} more</span></button>
+      <div class="more-row">
+        <button class="more" type="button"><span data-l="ja">もっと見る（<b class="more-n">{{ items.size | minus: 8 }}</b>件）</span><span data-l="en">Show more (<b class="more-n">{{ items.size | minus: 8 }}</b>)</span></button>
+        <button class="close-more" type="button" hidden><span data-l="ja">閉じる</span><span data-l="en">Close</span></button>
+      </div>
       {%- endif -%}
     </div>
     {%- endfor -%}
@@ -167,11 +170,11 @@ layout: null
       <ol class="timeline">
         <li><span class="tl-y">Early</span><span><span data-l="ja">雑誌『演劇ぶっく』（現・えんぶ）の編集者として、演劇と映画の学校「ENBUゼミナール」の立ち上げに参加</span><span data-l="en">Editor at the theater magazine Engeki Book (now Enbu); helped launch ENBU Seminar, a school for theater and film</span></span></li>
         <li><span class="tl-y">1999</span><span><span data-l="ja">映画雑誌『ピクトアップ』の創刊に携わる</span><span data-l="en">Joined the launch of the film magazine Pictup</span></span></li>
-        <li><span class="tl-y">2004</span><span><span data-l="ja">フリーのライター／インタビュアーとして独立</span><span data-l="en">Went freelance as a writer and interviewer</span></span></li>
-        <li><span class="tl-y">Now</span><span><span data-l="ja">日経エンタテインメント！、キネマ旬報ほか、雑誌・Webで取材・執筆</span><span data-l="en">Writes for Nikkei Entertainment!, Kinema Junpo and other magazines and websites</span></span></li>
+        <li><span class="tl-y">2004</span><span><span data-l="ja">フリーのライター／インタビュアーとして独立。『映画監督への道』『ゼロからの脚本術』などの編著書を刊行</span><span data-l="en">Went freelance as a writer and interviewer; edited and wrote books including Eiga Kantoku e no Michi and Zero kara no Kyakuhonjutsu</span></span></li>
+        <li><span class="tl-y">Now</span><span><span data-l="ja">日経エンタテインメント！、キネマ旬報、日経トレンディ、Pen、タレントパワーランキングほか、雑誌・Webで取材・執筆</span><span data-l="en">Writes for Nikkei Entertainment!, Kinema Junpo, Nikkei Trendy, Pen, Talent Power Ranking and other magazines and websites</span></span></li>
       </ol>
       <div class="pf-stats pf-stats-2">
-        <p><b><span class="count" data-to="{{ works | size }}">0</span><small><span data-l="ja">本</span><span data-l="en"></span></small></b><span><span data-l="ja">掲載実績（抜粋）</span><span data-l="en">selected works</span></span></p>
+        <p><b><span class="count" data-to="{{ works | size }}">0</span><small><span data-l="ja">本</span><span data-l="en"></span></small></b><span><span data-l="ja">掲載実績（本サイトで紹介の記事数）</span><span data-l="en">articles on this site</span></span></p>
         <p><b><span class="count" data-to="1000">0</span><small><span data-l="ja">人以上</span><span data-l="en">+</span></small></b><span><span data-l="ja">取材実績</span><span data-l="en">people interviewed</span></span></p>
       </div>
     </div>
@@ -240,9 +243,19 @@ layout: null
   tabs.forEach(t=>t.addEventListener('click',()=>{
     tabs.forEach(x=>x.classList.remove('is-active')); t.classList.add('is-active');
     const f=t.dataset.filter;
-    groups.forEach(g=>{const s=f==='all'||g.dataset.cat===f; g.hidden=!s; g.classList.toggle('is-open',f!=='all'&&s); if(s)showAll(g);});
+    groups.forEach(g=>{const s=f==='all'||g.dataset.cat===f; g.hidden=!s; g.dataset.base=f==='all'?8:32; if(s)page(g,+g.dataset.base);});
   }));
-  document.querySelectorAll('.more').forEach(b=>b.addEventListener('click',()=>{const g=b.closest('.group');g.classList.add('is-open');showAll(g);}));
+  function page(g,n){
+    const ts=g.querySelectorAll('.tile'); n=Math.min(n,ts.length); g.dataset.n=n;
+    ts.forEach((t,i)=>t.classList.toggle('is-extra',i>=n));
+    const rest=ts.length-n, m=g.querySelector('.more'), c=g.querySelector('.close-more');
+    if(m){m.hidden=rest<=0; m.querySelectorAll('.more-n').forEach(e=>e.textContent=rest);}
+    if(c){c.hidden=n<=+(g.dataset.base||8);}
+    showAll(g);
+  }
+  document.querySelectorAll('.group').forEach(g=>{g.dataset.base=8;});
+  document.querySelectorAll('.more').forEach(b=>b.addEventListener('click',()=>{const g=b.closest('.group');page(g,(+g.dataset.n||8)+32);}));
+  document.querySelectorAll('.close-more').forEach(b=>b.addEventListener('click',()=>{const g=b.closest('.group');page(g,+g.dataset.base||8);g.scrollIntoView({behavior:'smooth',block:'start'});}));
 
   // reveal on scroll
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
