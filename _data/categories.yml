@@ -4,8 +4,8 @@
   en: Actors
   shape: wide
 - id: directors
-  label: 映画監督
-  en: Directors
+  label: 映画監督・クリエイター
+  en: Directors & Creators
   shape: wide
 - id: magazine
   label: 雑誌

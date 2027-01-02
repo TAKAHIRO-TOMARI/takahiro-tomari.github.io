@@ -658,17 +658,17 @@
   image: images/xt_watch_00008_00092.jpg
   date: 2020-12
 - category: actors
-  title: "放送作家・白武ときおインタビュー｜コアとマス、それぞれしっかり笑いをとりたい。【創造の挑戦者たち#45】"
-  url: "https://www.pen-online.jp/article/003348.html"
-  media: "Pen Online"
-  image: images/pen_003348.jpg
-  date: 2020-11
-- category: actors
   title: "吉田鋼太郎が考える、シェイクスピアの魅力。"
   url: "https://www.pen-online.jp/article/007423.html"
   media: "Pen Online"
   image: images/pen_007423.jpg
   date: 2020-10
+- category: actors
+  title: "不惑を迎えこれからは、想像を形にする十年に。"
+  url: "https://www.pen-online.jp/article/003048.html"
+  media: "Pen Online"
+  image: images/pen_003048.jpg
+  date: 2020-07
 
 # ---------- directors ----------
 - category: directors
@@ -719,6 +719,12 @@
   media: "日経クロストレンド"
   image: images/director_21.jpg
   date: 2026-07
+- category: directors
+  title: "ヒットメーカー・山田兼司Ｐが語る、今、日本映画に訪れているチャンス"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/01206/00004/"
+  media: "日経クロストレンド"
+  image: images/etc_27.jpg
+  date: 2026-06
 - category: directors
   title: "天野千尋監督『マジカル・シークレット・ツアー』金塊の密輸で見つけた「自分の意志」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01233/00026/"
@@ -977,11 +983,125 @@
   image: "images/sh_12369.jpg"
   date: 2022-05
 - category: directors
+  title: "藤井 亮・映像作家インタビュー｜アホやなあと思ってもらえたら、いちばんいい。【創造の挑戦者たち#52】"
+  url: "https://www.pen-online.jp/article/003476.html"
+  media: "Pen Online"
+  image: images/pen_003476.jpg
+  date: 2021-03
+- category: directors
+  title: "【証言者が語る】後編：チームが目指す方向を明確に示す、佐藤可士和のコミュニケーション力。"
+  url: "https://www.pen-online.jp/article/001251.html"
+  media: "Pen Online"
+  image: images/pen_001251.jpg
+  date: 2021-02
+- category: directors
+  title: "【証言者が語る】中編：“庶民感覚を忘れない”佐藤可士和の意外な一面。"
+  url: "https://www.pen-online.jp/article/001242.html"
+  media: "Pen Online"
+  image: images/pen_001242.jpg
+  date: 2021-02
+- category: directors
+  title: "【証言者が語る】前編：新たなスタンダードをつくり続ける、佐藤可士和の魅力とは?"
+  url: "https://www.pen-online.jp/article/001241.html"
+  media: "Pen Online"
+  image: images/pen_001241.jpg
+  date: 2021-02
+- category: directors
+  title: "放送作家・白武ときおインタビュー｜コアとマス、それぞれしっかり笑いをとりたい。【創造の挑戦者たち#45】"
+  url: "https://www.pen-online.jp/article/003348.html"
+  media: "Pen Online"
+  image: images/pen_003348.jpg
+  date: 2020-11
+- category: directors
+  title: "共感を生む動画とは？ 注目クリエイターが導き出した3つの法則"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00362/00007/"
+  media: "日経クロストレンド"
+  image: images/xt_18_00362_00007.jpg
+  date: 2020-11
+- category: directors
+  title: "『スター・ウォーズ』完結編で活躍する日本人のCGモデラー、成田昌隆の仕事とは。"
+  url: "https://www.pen-online.jp/article/001071.html"
+  media: "Pen Online"
+  image: images/pen_001071.jpg
+  date: 2019-12
+- category: directors
+  title: "「価格1円」の雑誌で、モノの価値を問いかける。"
+  url: "https://www.pen-online.jp/article/002751.html"
+  media: "Pen Online"
+  image: images/pen_002751.jpg
+  date: 2019-10
+- category: directors
+  title: "ピクサーの作品は、想像力と技術の融合から生まれる——。『トイ・ストーリー』に携わり続けた小西園子さんが夢見る、アニメーションの未来とは？"
+  url: "https://www.pen-online.jp/article/006690.html"
+  media: "Pen Online"
+  image: images/pen_006690.jpg
+  date: 2019-07
+- category: directors
+  title: "川村元気氏 ヒットの秘訣は「要素の掛け算」と「集合的無意識」"
+  url: "https://xtrend.nikkei.com/atcl/contents/18/00027/00006/"
+  media: "日経クロストレンド"
+  image: images/xt_18_00027_00006.jpg
+  date: 2018-11
+- category: directors
   title: "日常と幻想を同時に描く、日本映画界の新星。"
   url: "https://www.pen-online.jp/article/002048.html"
   media: "Pen Online"
   image: images/pen_002048.jpg
   date: 2018-09
+- category: directors
+  title: "自由に満ちたデザインを、老舗メーカーから発信。"
+  url: "https://www.pen-online.jp/article/002040.html"
+  media: "Pen Online"
+  image: images/pen_002040.jpg
+  date: 2018-08
+- category: directors
+  title: "“動く”コラージュで、表現の地平を切り拓く。"
+  url: "https://www.pen-online.jp/article/001996.html"
+  media: "Pen Online"
+  image: images/pen_001996.jpg
+  date: 2018-07
+- category: directors
+  title: "町で見つけたアイデアを、「編集」するデザイン"
+  url: "https://www.pen-online.jp/article/001845.html"
+  media: "Pen Online"
+  image: images/pen_001845.jpg
+  date: 2018-03
+- category: directors
+  title: "プールでしか撮れない、特別な一枚を追求する。"
+  url: "https://www.pen-online.jp/article/001837.html"
+  media: "Pen Online"
+  image: images/pen_001837.jpg
+  date: 2018-02
+- category: directors
+  title: "見る者の心を躍らせる、ポートレートを描く。"
+  url: "https://www.pen-online.jp/article/001800.html"
+  media: "Pen Online"
+  image: images/pen_001800.jpg
+  date: 2018-01
+- category: directors
+  title: "毎日いいね！が付く、ミニチュアで描く「景色」。"
+  url: "https://www.pen-online.jp/article/001685.html"
+  media: "Pen Online"
+  image: images/pen_001685.jpg
+  date: 2017-09
+- category: directors
+  title: "物語も笑いも伝える、キレキレの４人のダンス"
+  url: "https://www.pen-online.jp/article/001644.html"
+  media: "Pen Online"
+  image: images/pen_001644.jpg
+  date: 2017-07
+- category: directors
+  title: "風船にカメラを付けて、遥かなる宇宙を撮影する。"
+  url: "https://www.pen-online.jp/article/001637.html"
+  media: "Pen Online"
+  image: images/pen_001637.jpg
+  date: 2017-07
+- category: directors
+  title: "日本人の、このスタイルで、やるべきダンスを探る。"
+  url: "https://www.pen-online.jp/article/001639.html"
+  media: "Pen Online"
+  image: images/pen_001639.jpg
+  date: 2017-07
 
 # ---------- magazine ----------
 - category: magazine
@@ -2534,12 +2654,6 @@
   image: images/etc_26.jpg
   date: 2026-09
 - category: etc
-  title: "ヒットメーカー・山田兼司Ｐが語る、今、日本映画に訪れているチャンス"
-  url: "https://xtrend.nikkei.com/atcl/contents/18/01206/00004/"
-  media: "日経クロストレンド"
-  image: images/etc_27.jpg
-  date: 2026-06
-- category: etc
   title: "ヒットメーカーが新たな座組で届ける『田鎖ブラザーズ』"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00897/00070/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
   media: "日経クロストレンド"
@@ -2865,53 +2979,11 @@
   image: "images/sh_38673.jpg"
   date: 2022-08
 - category: etc
-  title: "藤井 亮・映像作家インタビュー｜アホやなあと思ってもらえたら、いちばんいい。【創造の挑戦者たち#52】"
-  url: "https://www.pen-online.jp/article/003476.html"
-  media: "Pen Online"
-  image: images/pen_003476.jpg
-  date: 2021-03
-- category: etc
-  title: "【証言者が語る】前編：新たなスタンダードをつくり続ける、佐藤可士和の魅力とは?"
-  url: "https://www.pen-online.jp/article/001241.html"
-  media: "Pen Online"
-  image: images/pen_001241.jpg
-  date: 2021-02
-- category: etc
-  title: "【証言者が語る】中編：“庶民感覚を忘れない”佐藤可士和の意外な一面。"
-  url: "https://www.pen-online.jp/article/001242.html"
-  media: "Pen Online"
-  image: images/pen_001242.jpg
-  date: 2021-02
-- category: etc
-  title: "【証言者が語る】後編：チームが目指す方向を明確に示す、佐藤可士和のコミュニケーション力。"
-  url: "https://www.pen-online.jp/article/001251.html"
-  media: "Pen Online"
-  image: images/pen_001251.jpg
-  date: 2021-02
-- category: etc
   title: "ホリプロデジタル 30歳社長が描く「芸能人3.0」への成長戦略"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00362/00012/"
   media: "日経クロストレンド"
   image: images/xt_18_00362_00012.jpg
   date: 2020-11
-- category: etc
-  title: "共感を生む動画とは？ 注目クリエイターが導き出した3つの法則"
-  url: "https://xtrend.nikkei.com/atcl/contents/18/00362/00007/"
-  media: "日経クロストレンド"
-  image: images/xt_18_00362_00007.jpg
-  date: 2020-11
-- category: etc
-  title: "不惑を迎えこれからは、想像を形にする十年に。"
-  url: "https://www.pen-online.jp/article/003048.html"
-  media: "Pen Online"
-  image: images/pen_003048.jpg
-  date: 2020-07
-- category: etc
-  title: "『スター・ウォーズ』完結編で活躍する日本人のCGモデラー、成田昌隆の仕事とは。"
-  url: "https://www.pen-online.jp/article/001071.html"
-  media: "Pen Online"
-  image: images/pen_001071.jpg
-  date: 2019-12
 - category: etc
   title: "舞台芸術の可能性を探求する――。「フェスティバル/トーキョー」が今年も池袋を中心に開催。"
   url: "https://www.pen-online.jp/article/006830.html"
@@ -2925,83 +2997,11 @@
   image: images/pen_006851.jpg
   date: 2019-10
 - category: etc
-  title: "「価格1円」の雑誌で、モノの価値を問いかける。"
-  url: "https://www.pen-online.jp/article/002751.html"
-  media: "Pen Online"
-  image: images/pen_002751.jpg
-  date: 2019-10
-- category: etc
-  title: "ピクサーの作品は、想像力と技術の融合から生まれる——。『トイ・ストーリー』に携わり続けた小西園子さんが夢見る、アニメーションの未来とは？"
-  url: "https://www.pen-online.jp/article/006690.html"
-  media: "Pen Online"
-  image: images/pen_006690.jpg
-  date: 2019-07
-- category: etc
-  title: "川村元気氏 ヒットの秘訣は「要素の掛け算」と「集合的無意識」"
-  url: "https://xtrend.nikkei.com/atcl/contents/18/00027/00006/"
-  media: "日経クロストレンド"
-  image: images/xt_18_00027_00006.jpg
-  date: 2018-11
-- category: etc
-  title: "自由に満ちたデザインを、老舗メーカーから発信。"
-  url: "https://www.pen-online.jp/article/002040.html"
-  media: "Pen Online"
-  image: images/pen_002040.jpg
-  date: 2018-08
-- category: etc
-  title: "“動く”コラージュで、表現の地平を切り拓く。"
-  url: "https://www.pen-online.jp/article/001996.html"
-  media: "Pen Online"
-  image: images/pen_001996.jpg
-  date: 2018-07
-- category: etc
-  title: "町で見つけたアイデアを、「編集」するデザイン"
-  url: "https://www.pen-online.jp/article/001845.html"
-  media: "Pen Online"
-  image: images/pen_001845.jpg
-  date: 2018-03
-- category: etc
-  title: "プールでしか撮れない、特別な一枚を追求する。"
-  url: "https://www.pen-online.jp/article/001837.html"
-  media: "Pen Online"
-  image: images/pen_001837.jpg
-  date: 2018-02
-- category: etc
-  title: "見る者の心を躍らせる、ポートレートを描く。"
-  url: "https://www.pen-online.jp/article/001800.html"
-  media: "Pen Online"
-  image: images/pen_001800.jpg
-  date: 2018-01
-- category: etc
   title: "村上隆や山口晃も参加！ 帰って来た『THE ドラえもん展 TOKYO 』が必見です。"
   url: "https://www.pen-online.jp/article/005999.html"
   media: "Pen Online"
   image: images/pen_005999.jpg
   date: 2017-10
-- category: etc
-  title: "毎日いいね！が付く、ミニチュアで描く「景色」。"
-  url: "https://www.pen-online.jp/article/001685.html"
-  media: "Pen Online"
-  image: images/pen_001685.jpg
-  date: 2017-09
-- category: etc
-  title: "日本人の、このスタイルで、やるべきダンスを探る。"
-  url: "https://www.pen-online.jp/article/001639.html"
-  media: "Pen Online"
-  image: images/pen_001639.jpg
-  date: 2017-07
-- category: etc
-  title: "風船にカメラを付けて、遥かなる宇宙を撮影する。"
-  url: "https://www.pen-online.jp/article/001637.html"
-  media: "Pen Online"
-  image: images/pen_001637.jpg
-  date: 2017-07
-- category: etc
-  title: "物語も笑いも伝える、キレキレの４人のダンス"
-  url: "https://www.pen-online.jp/article/001644.html"
-  media: "Pen Online"
-  image: images/pen_001644.jpg
-  date: 2017-07
 - category: review
   title: "曲がりくねった道を歩んだアラサー男女7人 自分らしく生きるために出した愛の答えとは？ 「アイのない恋人たち」最終話"
   url: "https://abc-magazine.asahi.co.jp/post-18952/"

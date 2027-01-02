@@ -103,7 +103,7 @@ layout: null
       </a>
       {%- endfor -%}
     </div>
-    <h3><span class="role-en">{% if rid == "magazine" %}Magazines &amp; Books{% elsif rid == "directors" %}Film Directors{% else %}{{ rc.en }}{% endif %}</span><span class="role-ja" data-l="ja">{% if rid == "magazine" %}雑誌・書籍{% else %}{{ rc.label }}{% endif %}</span></h3>
+    <h3><span class="role-en">{% if rid == "magazine" %}Magazines &amp; Books{% elsif rid == "directors" %}Directors &amp; Creators{% else %}{{ rc.en | escape }}{% endif %}</span><span class="role-ja" data-l="ja">{% if rid == "magazine" %}雑誌・書籍{% else %}{{ rc.label }}{% endif %}</span></h3>
   </div>
   {%- endfor -%}
 </section>
