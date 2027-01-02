@@ -663,6 +663,11 @@
   media: "Pen Online"
   image: images/pen_003348.jpg
   date: 2020-11
+- category: actors
+  title: "吉田鋼太郎が考える、シェイクスピアの魅力。"
+  url: "https://www.pen-online.jp/article/007423.html"
+  media: "Pen Online"
+  date: 2020-10
 
 # ---------- directors ----------
 - category: directors
@@ -970,6 +975,12 @@
   media: "集英社オンライン"
   image: "images/sh_12369.jpg"
   date: 2022-05
+- category: directors
+  title: "日常と幻想を同時に描く、日本映画界の新星。"
+  url: "https://www.pen-online.jp/article/002048.html"
+  media: "Pen Online"
+  image: images/pen_002048.jpg
+  date: 2018-09
 
 # ---------- magazine ----------
 - category: magazine
@@ -1681,11 +1692,21 @@
   image: images/xt_18_00008_00109.jpg
   date: 2023-09
 - category: cm
+  title: "気鋭の映像作家・林響太朗が手がけた、母校である多摩美の動画が心を鷲掴み！"
+  url: "https://www.pen-online.jp/article/013748.html"
+  media: "Pen Online"
+  date: 2023-07
+- category: cm
   title: "旬の女優×中森明菜で新興企業のCMが話題に 裏に広告業界の巨人"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00108/"
   media: "日経クロストレンド"
   image: images/xt_18_00008_00108.jpg
   date: 2023-07
+- category: cm
+  title: "本家・RIZINチームが参加！「格オタ」たちに刺さりまくる、ファミマの「煽りV」CM"
+  url: "https://www.pen-online.jp/article/013593.html"
+  media: "Pen Online"
+  date: 2023-06
 - category: cm
   title: "Mattの中に1人だけ桑田 イシダのインパクトCMが誕生するまで"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00107/"
@@ -1699,11 +1720,26 @@
   image: images/xt_18_00008_00106.jpg
   date: 2023-05
 - category: cm
+  title: "驚異の歌唱力！ 白石麻衣と絢香の「THE FIRST TAKE×スーパードライ」が、他社コラボとの突破口に？"
+  url: "https://www.pen-online.jp/article/012994.html"
+  media: "Pen Online"
+  date: 2023-04
+- category: cm
   title: "林遣都「エンドロール風CM」ができるまで 医療従事者からも反響"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00105/"
   media: "日経クロストレンド"
   image: images/xt_18_00008_00105.jpg
   date: 2023-04
+- category: cm
+  title: "\"ニセモノの桑田\"がX線検査装置で排除。Matt＆桑田真澄の親子共演CMが話題に"
+  url: "https://www.pen-online.jp/article/012774.html"
+  media: "Pen Online"
+  date: 2023-03
+- category: cm
+  title: "南沙良で“完全復活”。名作CM「JR SKISKI」32年の歴史を振り返る"
+  url: "https://www.pen-online.jp/article/012619.html"
+  media: "Pen Online"
+  date: 2023-02
 - category: cm
   title: "ももクロが旅を満喫 楽天トラベル、スマホでCM撮影の効果"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00104/"
@@ -1711,11 +1747,31 @@
   image: images/xt_18_00008_00104.jpg
   date: 2023-02
 - category: cm
+  title: "アニメ・実写・音楽、あらゆるクリエティブが集結した「ほろよい」CMに注目【動画】"
+  url: "https://www.pen-online.jp/article/012344.html"
+  media: "Pen Online"
+  date: 2023-01
+- category: cm
+  title: "「受験を思い出して泣いた」 縦動画で表現する、カロリーメイトの受験生応援CM【動画】"
+  url: "https://www.pen-online.jp/article/012408.html"
+  media: "Pen Online"
+  date: 2023-01
+- category: cm
   title: "CM後のツイート数が20倍に 住友林業が環境広告でやめた企業主語"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00103/"
   media: "日経クロストレンド"
   image: images/xt_18_00008_00103.jpg
   date: 2023-01
+- category: cm
+  title: "【動画】満島真之介を襲う謎の巨大な「手」の正体とは？"
+  url: "https://www.pen-online.jp/article/012082.html"
+  media: "Pen Online"
+  date: 2022-12
+- category: cm
+  title: "CMも倍速で見る時代？　\"タイパ最強\"のファストCMが登場！【動画】"
+  url: "https://www.pen-online.jp/article/012081.html"
+  media: "Pen Online"
+  date: 2022-12
 - category: cm
   title: "クラシエ「いち髪」 1年かけて撮影したCMで売り上げが30％増に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00102/"
@@ -1729,11 +1785,31 @@
   image: "images/sh_90071.jpg"
   date: 2022-12
 - category: cm
+  title: "「世界一売れた車」トヨタカローラが、メタバースの世界を駆ける！【動画】"
+  url: "https://www.pen-online.jp/article/012028.html"
+  media: "Pen Online"
+  date: 2022-11
+- category: cm
   title: "TOKIUM、請求書と格闘する“防衛隊”描く異色CMで売り上げ急伸"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00101/"
   media: "日経クロストレンド"
   image: images/xt_18_00008_00101.jpg
   date: 2022-11
+- category: cm
+  title: "「めちゃくちゃかっこいい」。西島秀俊が仮面ライダーに続き、謎のヒーロー役に挑戦【動画】"
+  url: "https://www.pen-online.jp/article/011700.html"
+  media: "Pen Online"
+  date: 2022-10
+- category: cm
+  title: "「情報量がすごい」。日清「完全メシ」のCMが完全すぎる【動画】"
+  url: "https://www.pen-online.jp/article/011766.html"
+  media: "Pen Online"
+  date: 2022-10
+- category: cm
+  title: "「君たちは、ゴミじゃない」。新しい地図の三人が語りかける【動画】"
+  url: "https://www.pen-online.jp/article/011881.html"
+  media: "Pen Online"
+  date: 2022-10
 - category: cm
   title: "三井住友“2社横断CM”で豪華キャスト共演 ポイント確認数3倍に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00100/"
@@ -1746,6 +1822,11 @@
   media: "日経クロストレンド"
   image: images/xt_18_00008_00099.jpg
   date: 2022-10
+- category: cm
+  title: "「全ピクルス嫌いが共感」。マクドナルドのCMが泣ける【動画】"
+  url: "https://www.pen-online.jp/article/011583.html"
+  media: "Pen Online"
+  date: 2022-09
 - category: cm
   title: "日清紡「何をやっているかは知らない～」 馬が歌ってCM好感度2位"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00098/"
@@ -1867,6 +1948,11 @@
   image: images/xt_18_00008_00077.jpg
   date: 2021-01
 - category: cm
+  title: "人気クリエイティブ・ディレクターの佐藤カズーが制作した、後継者不足に悩む伊那谷・ざざ虫漁のCMとは？"
+  url: "https://www.pen-online.jp/article/001209.html"
+  media: "Pen Online"
+  date: 2020-11
+- category: cm
   title: "キウイブラザーズに見る キャラの強みはブランド資産になること"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00076/"
   media: "日経クロストレンド"
@@ -1974,6 +2060,11 @@
   media: "日経クロストレンド"
   image: images/xt_18_00008_00059.jpg
   date: 2020-03
+- category: cm
+  title: "常識を覆す音や演出。 CMで流行をつくりたい。"
+  url: "https://www.pen-online.jp/article/002936.html"
+  media: "Pen Online"
+  date: 2020-02
 - category: cm
   title: "雪印メグミルクCM、“シズルカット”とダンスで「何回も見たい」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00057/"
@@ -2316,6 +2407,12 @@
   media: "日経クロストレンド"
   image: images/xt_18_00008_00001.jpg
   date: 2018-06
+- category: cm
+  title: "気張らない撮影現場から、愛されるCMを生み出す。"
+  url: "https://www.pen-online.jp/article/001617.html"
+  media: "Pen Online"
+  image: images/pen_001617.jpg
+  date: 2017-06
 
 # ---------- book ----------
 - category: book
@@ -2751,6 +2848,26 @@
   image: "images/sh_38673.jpg"
   date: 2022-08
 - category: etc
+  title: "藤井 亮・映像作家インタビュー｜アホやなあと思ってもらえたら、いちばんいい。【創造の挑戦者たち#52】"
+  url: "https://www.pen-online.jp/article/003476.html"
+  media: "Pen Online"
+  date: 2021-03
+- category: etc
+  title: "【証言者が語る】前編：新たなスタンダードをつくり続ける、佐藤可士和の魅力とは?"
+  url: "https://www.pen-online.jp/article/001241.html"
+  media: "Pen Online"
+  date: 2021-02
+- category: etc
+  title: "【証言者が語る】中編：“庶民感覚を忘れない”佐藤可士和の意外な一面。"
+  url: "https://www.pen-online.jp/article/001242.html"
+  media: "Pen Online"
+  date: 2021-02
+- category: etc
+  title: "【証言者が語る】後編：チームが目指す方向を明確に示す、佐藤可士和のコミュニケーション力。"
+  url: "https://www.pen-online.jp/article/001251.html"
+  media: "Pen Online"
+  date: 2021-02
+- category: etc
   title: "ホリプロデジタル 30歳社長が描く「芸能人3.0」への成長戦略"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00362/00012/"
   media: "日経クロストレンド"
@@ -2763,11 +2880,104 @@
   image: images/xt_18_00362_00007.jpg
   date: 2020-11
 - category: etc
+  title: "不惑を迎えこれからは、想像を形にする十年に。"
+  url: "https://www.pen-online.jp/article/003048.html"
+  media: "Pen Online"
+  date: 2020-07
+- category: etc
+  title: "『スター・ウォーズ』完結編で活躍する日本人のCGモデラー、成田昌隆の仕事とは。"
+  url: "https://www.pen-online.jp/article/001071.html"
+  media: "Pen Online"
+  date: 2019-12
+- category: etc
+  title: "舞台芸術の可能性を探求する――。「フェスティバル/トーキョー」が今年も池袋を中心に開催。"
+  url: "https://www.pen-online.jp/article/006830.html"
+  media: "Pen Online"
+  image: images/pen_006830.jpg
+  date: 2019-10
+- category: etc
+  title: "舞台芸術祭「フェスティバル/トーキョー19」が開催中。パフォーミング・アーツの最前線を探る「トランスフィールド from アジア」を見逃すな！"
+  url: "https://www.pen-online.jp/article/006851.html"
+  media: "Pen Online"
+  image: images/pen_006851.jpg
+  date: 2019-10
+- category: etc
+  title: "「価格1円」の雑誌で、モノの価値を問いかける。"
+  url: "https://www.pen-online.jp/article/002751.html"
+  media: "Pen Online"
+  image: images/pen_002751.jpg
+  date: 2019-10
+- category: etc
+  title: "ピクサーの作品は、想像力と技術の融合から生まれる——。『トイ・ストーリー』に携わり続けた小西園子さんが夢見る、アニメーションの未来とは？"
+  url: "https://www.pen-online.jp/article/006690.html"
+  media: "Pen Online"
+  date: 2019-07
+- category: etc
   title: "川村元気氏 ヒットの秘訣は「要素の掛け算」と「集合的無意識」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00027/00006/"
   media: "日経クロストレンド"
   image: images/xt_18_00027_00006.jpg
   date: 2018-11
+- category: etc
+  title: "自由に満ちたデザインを、老舗メーカーから発信。"
+  url: "https://www.pen-online.jp/article/002040.html"
+  media: "Pen Online"
+  image: images/pen_002040.jpg
+  date: 2018-08
+- category: etc
+  title: "“動く”コラージュで、表現の地平を切り拓く。"
+  url: "https://www.pen-online.jp/article/001996.html"
+  media: "Pen Online"
+  image: images/pen_001996.jpg
+  date: 2018-07
+- category: etc
+  title: "町で見つけたアイデアを、「編集」するデザイン"
+  url: "https://www.pen-online.jp/article/001845.html"
+  media: "Pen Online"
+  image: images/pen_001845.jpg
+  date: 2018-03
+- category: etc
+  title: "プールでしか撮れない、特別な一枚を追求する。"
+  url: "https://www.pen-online.jp/article/001837.html"
+  media: "Pen Online"
+  image: images/pen_001837.jpg
+  date: 2018-02
+- category: etc
+  title: "見る者の心を躍らせる、ポートレートを描く。"
+  url: "https://www.pen-online.jp/article/001800.html"
+  media: "Pen Online"
+  image: images/pen_001800.jpg
+  date: 2018-01
+- category: etc
+  title: "村上隆や山口晃も参加！ 帰って来た『THE ドラえもん展 TOKYO 』が必見です。"
+  url: "https://www.pen-online.jp/article/005999.html"
+  media: "Pen Online"
+  image: images/pen_005999.jpg
+  date: 2017-10
+- category: etc
+  title: "毎日いいね！が付く、ミニチュアで描く「景色」。"
+  url: "https://www.pen-online.jp/article/001685.html"
+  media: "Pen Online"
+  image: images/pen_001685.jpg
+  date: 2017-09
+- category: etc
+  title: "日本人の、このスタイルで、やるべきダンスを探る。"
+  url: "https://www.pen-online.jp/article/001639.html"
+  media: "Pen Online"
+  image: images/pen_001639.jpg
+  date: 2017-07
+- category: etc
+  title: "風船にカメラを付けて、遥かなる宇宙を撮影する。"
+  url: "https://www.pen-online.jp/article/001637.html"
+  media: "Pen Online"
+  image: images/pen_001637.jpg
+  date: 2017-07
+- category: etc
+  title: "物語も笑いも伝える、キレキレの４人のダンス"
+  url: "https://www.pen-online.jp/article/001644.html"
+  media: "Pen Online"
+  image: images/pen_001644.jpg
+  date: 2017-07
 - category: review
   title: "曲がりくねった道を歩んだアラサー男女7人 自分らしく生きるために出した愛の答えとは？ 「アイのない恋人たち」最終話"
   url: "https://abc-magazine.asahi.co.jp/post-18952/"
