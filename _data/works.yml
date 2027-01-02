@@ -15,6 +15,7 @@
 # ============================================================
 
 
+
 # ---------- actors ----------
 - category: actors
   title: "2026年「来年の顔」K（&TEAM） 「最終目標は日本で一番愛される人」"
@@ -136,6 +137,7 @@
   title: "瞬発力で20代、30代を生きた稲垣吾郎 50代の「今が一番幸せ」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01100/00009/"
   media: "日経クロストレンド"
+  image: images/xt_18_01100_00009.jpg
   date: 2025-06
 - category: actors
   title: "『波うららかに、めおと日和』で“鬼バズ”！本田響矢のタレントパワーを支える意外な支持層"
@@ -146,6 +148,7 @@
   title: "板垣李光人 GP帯連ドラ初主演への思い、プレッシャーと責任感"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01127/00005/"
   media: "日経クロストレンド"
+  image: images/xt_18_01127_00005.jpg
   date: 2025-03
 - category: actors
   title: "出演ラッシュが続く俳優・野村康太のタレントパワーと“意外に高い”支持層は？"
@@ -156,6 +159,7 @@
   title: "見上愛 大河や主演作で躍進、手元に台本がない瞬間がなかった1年"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01108/00007/"
   media: "日経クロストレンド"
+  image: images/xt_18_01108_00007.jpg
   date: 2025-01
 - category: actors
   title: "大河ドラマ『光る君へ』で大ブレイク！躍進が続く塩野瑛久のタレントパワーを徹底分析"
@@ -171,11 +175,13 @@
   title: "芦田愛菜がタレントパワー女優2位 人気女優へ成長できた成功要因とは"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01041/00014/"
   media: "日経クロストレンド"
+  image: images/xt_18_01041_00014.jpg
   date: 2024-08
 - category: actors
   title: "磯村勇斗 助演男優賞を席巻、「苦しくても、役者はやめられない」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01020/00004/"
   media: "日経クロストレンド"
+  image: images/xt_18_01020_00004.jpg
   date: 2024-07
 - category: actors
   title: "春ドラマに4本出演とオリコン1位で脚光！高野洸のタレントパワーを徹底分析"
@@ -186,6 +192,7 @@
   title: "『アンメット』杉咲花 オペ室で手術を見学し脳外科医役に備える"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00897/00038/"
   media: "日経クロストレンド"
+  image: images/xt_18_00897_00038.jpg
   date: 2024-04
 - category: actors
   title: "『アイのない恋人たち』『ちむどんどん』などで急上昇！ 前田公輝のタレントパワーを徹底分析"
@@ -196,36 +203,43 @@
   title: "小芝風花 23年は連ドラ4本で“覚醒”、いよいよ『大奥』の大役へ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00962/00002/"
   media: "日経クロストレンド"
+  image: images/xt_18_00962_00002.jpg
   date: 2024-02
 - category: actors
   title: "音楽やバラエティで大活躍のano 徹底したのは「嘘をつかない」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00936/00014/"
   media: "日経クロストレンド"
+  image: images/xt_18_00936_00014.jpg
   date: 2024-02
 - category: actors
   title: "23年エンタ界席巻のano 心掛けていた自分の芯をしっかり持つこと"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00936/00013/"
   media: "日経クロストレンド"
+  image: images/xt_18_00936_00013.jpg
   date: 2024-02
 - category: actors
   title: "『アイのない恋人たち』岡崎紗絵 7人の恋愛劇でGP帯初ヒロイン"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00897/00017/"
   media: "日経クロストレンド"
+  image: images/xt_18_00897_00017.jpg
   date: 2024-01
 - category: actors
   title: "佐野勇斗「現状維持は退化。常に全力で努力し、上を目指したい」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00920/00001/"
   media: "日経クロストレンド"
+  image: images/xt_18_00920_00001.jpg
   date: 2023-11
 - category: actors
   title: "原菜乃華 話題作に大河ドラマと大活躍の20歳がサイコパスに挑戦"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00602/00060/"
   media: "日経クロストレンド"
+  image: images/xt_18_00602_00060.jpg
   date: 2023-10
 - category: actors
   title: "『あな忘』堀田真由 地上波連ドラ初主演は浅野妙子オリジナル脚本"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00897/00006/"
   media: "日経クロストレンド"
+  image: images/xt_18_00897_00006.jpg
   date: 2023-10
 - category: actors
   title: "『18／40』『夜きみ』などで存在感・上杉柊平のタレントパワーを徹底分析"
@@ -236,6 +250,7 @@
   title: "箭内夢菜 『明日カノ』の演技派が青春恋愛映画の友人役を好演"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00602/00053/"
   media: "日経クロストレンド"
+  image: images/xt_18_00602_00053.jpg
   date: 2023-09
 - category: actors
   title: "メンズノンノモデルで夏ドラマ2本に出演！中川大輔のタレントパワーを徹底分析"
@@ -276,11 +291,13 @@
   title: "中川大志 僕の原動力は「作って届けることがスキ」という思い"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00766/00007/"
   media: "日経クロストレンド"
+  image: images/xt_18_00766_00007.jpg
   date: 2023-01
 - category: actors
   title: "中川大志 『鎌倉殿の13人』で大反響、壮絶な「散り様」の舞台裏"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00766/00006/"
   media: "日経クロストレンド"
+  image: images/xt_18_00766_00006.jpg
   date: 2023-01
 - category: actors
   title: "2月3日に『井上祐貴1st写真集 いま』を発売！上昇気流に乗る井上祐貴のタレントパワーを徹底分析"
@@ -321,6 +338,7 @@
   title: "2022年「今年の顔」に間宮祥太朗 「日本映画を面白く」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00564/00012/"
   media: "日経クロストレンド"
+  image: images/xt_18_00564_00012.jpg
   date: 2022-11
 - category: actors
   title: "10周年の節目に民放連ドラ初主演！松岡広大のタレントパワーを徹底分析"
@@ -351,11 +369,13 @@
   title: "杉野遥亮 結果は欲しいけど、真ん中の部分を忘れちゃいけない"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00019/"
   media: "日経クロストレンド"
+  image: images/xt_18_00581_00019.jpg
   date: 2022-08
 - category: actors
   title: "杉野遥亮 木村拓哉さんの背中を見られたことは大きかった"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00018/"
   media: "日経クロストレンド"
+  image: images/xt_18_00581_00018.jpg
   date: 2022-08
 - category: actors
   title: "成田凌が味わった「天と地」。前田敦子は「仕事で夢見心地はないかも」"
@@ -396,6 +416,7 @@
   title: "小川紗良 俳優、映画監督、文筆の“三刀流”が見据える未来とは"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00602/00003/"
   media: "日経クロストレンド"
+  image: images/xt_18_00602_00003.jpg
   date: 2022-03
 - category: actors
   title: "ドラマ主演が増える29歳・白洲迅を徹底分析。ファンが特に多い層は？ イメージワードは？"
@@ -506,11 +527,13 @@
   title: "田中みな実が勧める商品が大ヒット 「みな実売れ」を自己分析する"
   url: "https://xtrend.nikkei.com/atcl/contents/watch/00008/00093/"
   media: "日経クロストレンド"
+  image: images/xt_watch_00008_00093.jpg
   date: 2020-12
 - category: actors
   title: "女性が憧れる田中みな実 60万部突破の写真集秘話"
   url: "https://xtrend.nikkei.com/atcl/contents/watch/00008/00092/"
   media: "日経クロストレンド"
+  image: images/xt_watch_00008_00092.jpg
   date: 2020-12
 - category: actors
   title: "放送作家・白武ときおインタビュー｜コアとマス、それぞれしっかり笑いをとりたい。【創造の挑戦者たち#45】"
@@ -660,96 +683,115 @@
   title: "フリックでどんどん映像が切り替わる時代に「映画が勝つ方法」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01207/00005/"
   media: "日経クロストレンド"
+  image: images/xt_18_01207_00005.jpg
   date: 2025-08
 - category: directors
   title: "カンヌ映画祭コンペ部門に選出 早川千絵監督の話題作『ルノワール』"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00106/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00106.jpg
   date: 2025-06
 - category: directors
   title: "拘置所の収容者に“差入”することを生業とする男のサスペンス映画"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00095/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00095.jpg
   date: 2025-05
 - category: directors
   title: "ジャルジャル福徳秀介の小説家デビュー作が映画に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00088/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00088.jpg
   date: 2025-04
 - category: directors
   title: "橋本愛主演、中川大志共演で描く不器用な愛の群像劇が公開"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00075/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00075.jpg
   date: 2025-03
 - category: directors
   title: "中島健人とmiletの共演でifの世界を描く恋愛映画が公開"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00065/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00065.jpg
   date: 2025-02
 - category: directors
   title: "主演・菅田将暉、脚本・宮藤官九郎 笑って泣ける地方創生の物語"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00050/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00050.jpg
   date: 2025-01
 - category: directors
   title: "映画『はたらく細胞』 赤血球役は永野芽郁、佐藤健は白血球を演じる"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00039/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00039.jpg
   date: 2024-12
 - category: directors
   title: "映画『正体』 横浜流星が5つの顔を持つ逃亡犯を演じるサスペンス"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00035/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00035.jpg
   date: 2024-11
 - category: directors
   title: "映画『まる』 堂本剛と『めがね』荻上直子監督が異色のコラボ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00023/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00023.jpg
   date: 2024-10
 - category: directors
   title: "映画『Cloud クラウド』菅田将暉×黒沢清監督のサスペンススリラー"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00014/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00014.jpg
   date: 2024-09
 - category: directors
   title: "映画『ラストマイル』 物流が舞台のジェットコースター・ムービー"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00007/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00007.jpg
   date: 2024-08
 - category: directors
   title: "『化け猫あんずちゃん』 ロトスコープアニメが国際映画祭を席巻"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01027/00008/"
   media: "日経クロストレンド"
+  image: images/xt_18_01027_00008.jpg
   date: 2024-08
 - category: directors
   title: "藤井道人 BABELが企画に求めるのは強い思いや哲学込めた「気高さ」"
   url: "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/01432/"
   media: "日経クロストレンド"
+  image: images/xt_casestudy_00012_01432.jpg
   date: 2024-04
 - category: directors
   title: "『季節のない街』宮藤官九郎が初めて「企画」に名を連ねる意欲作"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00897/00033/"
   media: "日経クロストレンド"
+  image: images/xt_18_00897_00033.jpg
   date: 2024-04
 - category: directors
   title: "インタビュー北野武監督「海外に倣わず自分の作法でやってきた」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00930/00002/"
   media: "日経クロストレンド"
+  image: images/xt_18_00930_00002.jpg
   date: 2023-12
 - category: directors
   title: "97年生まれの堀内友貴監督 うれしかった同世代に選ばれた観客賞"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00919/00009/"
   media: "日経クロストレンド"
+  image: images/xt_18_00919_00009.jpg
   date: 2023-12
 - category: directors
   title: "Z世代監督の堀内友貴、『明ける夜に』が同世代に支持され劇場公開"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00919/00008/"
   media: "日経クロストレンド"
+  image: images/xt_18_00919_00008.jpg
   date: 2023-11
 - category: directors
   title: "『ゴジラ-1.0』山崎貴監督 作りながら感じたゴジラ映画と神事"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00070/"
   media: "日経クロストレンド"
+  image: images/xt_18_00581_00070.jpg
   date: 2023-11
 - category: directors
   title: "セクシー業界は昭和・平成・令和でどう変わったのか？ AV監督・カンパニー松尾が「頑張る」女優に感じる違和感とは"
@@ -765,26 +807,31 @@
   title: "前田哲×風間太樹（後編） ヒットメーカーが語る「今求められる表現」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00853/00002/"
   media: "日経クロストレンド"
+  image: images/xt_18_00853_00002.jpg
   date: 2023-06
 - category: directors
   title: "前田哲×風間太樹（前編） 映画＆ドラマ界をけん引する“師弟監督”"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00853/00001/"
   media: "日経クロストレンド"
+  image: images/xt_18_00853_00001.jpg
   date: 2023-06
 - category: directors
   title: "カンヌも認めた「怪物」 是枝監督が語る坂元裕二&坂本龍一との共作"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00605/00031/"
   media: "日経クロストレンド"
+  image: images/xt_18_00605_00031.jpg
   date: 2023-06
 - category: directors
   title: "劇場版『TOKYO MER』 大ヒットドラマの映画化5つの見どころ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00796/00007/"
   media: "日経クロストレンド"
+  image: images/xt_18_00796_00007.jpg
   date: 2023-04
 - category: directors
   title: "『レジェンド＆バタフライ』大友啓史、木村拓哉とのコラボ語る"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00581/00031/"
   media: "日経クロストレンド"
+  image: images/xt_18_00581_00031.jpg
   date: 2023-01
 - category: directors
   title: "日本の年間失踪者は8万人。『千夜、一夜』久保田直監督に聞く「消える人」と「待つ人」の心理"
@@ -935,6 +982,12 @@
   note: "『国宝』の李相日監督インタビューを担当。連載「Highlights映画」で『ルノワール』の早川千絵監督に取材。"
   date: 2025-06
 - category: magazine
+  title: "BEST FATHER BOOK 2025（ベスト・ファーザー ブック2025）"
+  url: "https://onlineshop.mfu.or.jp/items/109403141"
+  image: images/bfb_2025.jpg
+  note: "DAIGOさん、原晋さんインタビューを担当"
+  date: 2025-06
+- category: magazine
   title: "日経エンタテインメント！2025年6月号"
   url: "https://project.nikkeibp.co.jp/ent/monthly/2025/06/"
   image: images/ent_2025-06.jpg
@@ -1019,6 +1072,12 @@
   note: "新木優子さんインタビューを担当。連載「マンスリーセレクション邦画」で『朽ちないサクラ』の原廣利監督に取材。"
   date: 2024-06
 - category: magazine
+  title: "BEST FATHER BOOK 2024（ベスト・ファーザー ブック2024）"
+  url: "https://onlineshop.mfu.or.jp/items/86765597"
+  image: images/bfb_2024.jpg
+  note: "石原良純さん、鈴木おさむさんインタビューを担当"
+  date: 2024-06
+- category: magazine
   title: "日経エンタテインメント！2024年6月号"
   url: "https://project.nikkeibp.co.jp/ent/monthly/2024/06/"
   image: images/ent_2024-06.jpg
@@ -1091,6 +1150,12 @@
   note: "『First Love 初恋』の寒竹ゆり監督にインタビュー。連載「マンスリーセレクション邦画」で『君は放課後インソムニア』の池田千尋監督に取材。連載「CMフォーカス」で「キンチョール」を紹介。"
   date: 2023-06
 - category: magazine
+  title: "BEST FATHER BOOK 2023（ベスト・ファーザー ブック2023）"
+  url: "https://onlineshop.mfu.or.jp/items/75280411"
+  image: images/bfb_2023.jpg
+  note: "高橋克典さん、武藤敬司さん、桂宮治さんインタビューを担当"
+  date: 2023-06
+- category: magazine
   title: "日経エンタテインメント！2023年6月号"
   url: "https://project.nikkeibp.co.jp/ent/monthly/2023/06/"
   image: images/ent_2023-06.jpg
@@ -1156,6 +1221,12 @@
   image: images/ent_2022-08.jpg
   note: "男性俳優特集で杉野遥亮さん、「人気監督×20代俳優」を担当。連載「マンスリーセレクション邦画」で『今夜、世界からこの恋が消えても』の三木孝浩監督にインタビュー。連載「CMフォーカス」で日清紡を紹介。"
   date: 2022-07
+- category: magazine
+  title: "BEST FATHER BOOK 2022（ベスト・ファーザー ブック2022）"
+  url: "https://onlineshop.mfu.or.jp/items/63246684"
+  image: images/bfb_2022.jpg
+  note: "滝藤賢一さん、渡部暁斗さんインタビューを担当"
+  date: 2022-06
 - category: magazine
   title: "Pen No.520「新しい住みかの見つけ方」"
   url: "https://www.pen-online.jp/magazine/pen/520-howtofindanewhome.html"
@@ -1242,181 +1313,217 @@
   title: "企業別CM好感度2位 サントリーCMになぜ心が動かされるのか"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01314/00008/"
   media: "日経クロストレンド"
+  image: images/xt_18_01314_00008.jpg
   date: 2026-01
 - category: cm
   title: "目が離せないUber EatsのCM 言語の壁を越える伝え方とは"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01314/00007/"
   media: "日経クロストレンド"
+  image: images/xt_18_01314_00007.jpg
   date: 2026-01
 - category: cm
   title: "日清・安藤徳隆社長が語る “54歳”カップヌードルの若返り戦略"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01314/00006/"
   media: "日経クロストレンド"
+  image: images/xt_18_01314_00006.jpg
   date: 2026-01
 - category: cm
   title: "出稿企業数は増加 好感度調査から見るテレビCMの現在地"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01314/00003/"
   media: "日経クロストレンド"
+  image: images/xt_18_01314_00003.jpg
   date: 2026-01
 - category: cm
   title: "「ボディメンテ」 CM曲に『サクラ大戦』選んだ理由、増す音楽の重要性"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00131/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00131.jpg
   date: 2025-03
 - category: cm
   title: "舞台はコミケ 「ボディメンテ」CMが意識した『Culture is Media.』"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00130/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00130.jpg
   date: 2025-03
 - category: cm
   title: "「ボディメンテ」テレビCM “推し活”を通し描く新しい体調管理の輪郭"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00129/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00129.jpg
   date: 2025-03
 - category: cm
   title: "「AQUOS」CMに松田優作 成功に重要なのは「対象へのリスペクト」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00128/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00128.jpg
   date: 2024-11
 - category: cm
   title: "松田優作起用のシャープ・スマホCM ユーザー若返り販売台数3倍に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00127/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00127.jpg
   date: 2024-11
 - category: cm
   title: "「Vポイント」CM、ダウ9000起用で“ぶいぶい”訴求 成功要因を分析"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00126/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00126.jpg
   date: 2024-11
 - category: cm
   title: "認知度80％に至る「VポイントCM劇場」の舞台裏 歴史的統合を“事件”に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00125/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00125.jpg
   date: 2024-11
 - category: cm
   title: "山田裕貴起用エビスビール新CM ブランドの姿勢伝え前年比112％に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00124/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00124.jpg
   date: 2024-07
 - category: cm
   title: "エビスビールの新CM 創立者の言葉「愉快に活動すべし」がヒントに"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00123/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00123.jpg
   date: 2024-07
 - category: cm
   title: "レバレジーズ、「いびつな会話劇」支える賀来賢人と奈緒の演技力"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00122/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00122.jpg
   date: 2024-04
 - category: cm
   title: "賀来賢人を起用 レバレジーズ「こなしてんなよ？」で認知度向上"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00121/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00121.jpg
   date: 2024-04
 - category: cm
   title: "浅野忠信の目が「3」に OWNDAYSテレビCM、成功の5つのポイント"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00120/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00120.jpg
   date: 2024-03
 - category: cm
   title: "浅野忠信をテレビCM起用 売り上げ前年比141％のOWNDAYS"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00119/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00119.jpg
   date: 2024-03
 - category: cm
   title: "伊藤園、AIタレント起用CMの制作舞台裏 やって分かった長所と短所"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00118/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00118.jpg
   date: 2024-02
 - category: cm
   title: "伊藤園「AIタレント」起用のテレビCM バズを後押しした工夫とは"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00117/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00117.jpg
   date: 2024-02
 - category: cm
   title: "広瀬すずのサントリー・プレモルCM 注目集めた4つの“仕掛け”"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00116/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00116.jpg
   date: 2024-01
 - category: cm
   title: "発売20年のプレモル 大泉洋・広瀬すずのCMに込めた価値観の変化"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00115/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00115.jpg
   date: 2024-01
 - category: cm
   title: "森永ラムネ「受験生応援CM」 Z世代に響く普遍性と時代性のバランス"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00919/00006/"
   media: "日経クロストレンド"
+  image: images/xt_18_00919_00006.jpg
   date: 2023-12
 - category: cm
   title: "「消臭力」の西川貴教CM タレントの人気を“消費しない”哲学"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00114/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00114.jpg
   date: 2023-12
 - category: cm
   title: "「消臭力」の鹿毛康司氏に聞く 長寿CMは時代にどう寄り添ったか"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00113/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00113.jpg
   date: 2023-11
 - category: cm
   title: "マクドナルドCM「平成バーガー」大ヒットの舞台裏 Y2Kを描く秘訣"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00908/00003/"
   media: "日経クロストレンド"
+  image: images/xt_18_00908_00003.jpg
   date: 2023-10
 - category: cm
   title: "アップル、ZOZO、マクドナルド… 「Y2Kテイスト」のCMは誰に響いたか"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00908/00002/"
   media: "日経クロストレンド"
+  image: images/xt_18_00908_00002.jpg
   date: 2023-10
 - category: cm
   title: "小松菜奈と坂口健太郎起用「ソフラン Airis」 好感度生んだポイント"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00111/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00111.jpg
   date: 2023-10
 - category: cm
   title: "ライオン柔軟剤CM、小松菜奈と坂口健太郎起用 粘ったラストカット"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00110/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00110.jpg
   date: 2023-10
 - category: cm
   title: "キンチョール近未来風CM 景色は画像生成AIとブレストで作成"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00109/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00109.jpg
   date: 2023-09
 - category: cm
   title: "旬の女優×中森明菜で新興企業のCMが話題に 裏に広告業界の巨人"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00108/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00108.jpg
   date: 2023-07
 - category: cm
   title: "Mattの中に1人だけ桑田 イシダのインパクトCMが誕生するまで"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00107/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00107.jpg
   date: 2023-06
 - category: cm
   title: "森永ラムネ、20年ぶりCM 暗記用赤シートで示す「受験生への便益」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00106/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00106.jpg
   date: 2023-05
 - category: cm
   title: "林遣都「エンドロール風CM」ができるまで 医療従事者からも反響"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00105/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00105.jpg
   date: 2023-04
 - category: cm
   title: "ももクロが旅を満喫 楽天トラベル、スマホでCM撮影の効果"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00104/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00104.jpg
   date: 2023-02
 - category: cm
   title: "CM後のツイート数が20倍に 住友林業が環境広告でやめた企業主語"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00103/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00103.jpg
   date: 2023-01
 - category: cm
   title: "クラシエ「いち髪」 1年かけて撮影したCMで売り上げが30％増に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00102/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00102.jpg
   date: 2022-12
 - category: cm
   title: "2022年CM好感度ランキングは「コロナ禍の反動」を反映。新CM女王・芦田愛菜は「全年齢層から支持」"
@@ -1427,491 +1534,589 @@
   title: "TOKIUM、請求書と格闘する“防衛隊”描く異色CMで売り上げ急伸"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00101/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00101.jpg
   date: 2022-11
 - category: cm
   title: "三井住友“2社横断CM”で豪華キャスト共演 ポイント確認数3倍に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00100/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00100.jpg
   date: 2022-10
 - category: cm
   title: "タクシーアプリ「GO」 竹野内豊演じる剛田部長効果でDL数2.3倍"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00099/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00099.jpg
   date: 2022-10
 - category: cm
   title: "日清紡「何をやっているかは知らない～」 馬が歌ってCM好感度2位"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00098/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00098.jpg
   date: 2022-08
 - category: cm
   title: "“韓国ドラマあるある”でバズったチャミスル、テレビCMに進出"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00097/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00097.jpg
   date: 2022-07
 - category: cm
   title: "広瀬アリス怪演の「povo姉」に注目 KDDIがつくる強いCMの型"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00096/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00096.jpg
   date: 2022-06
 - category: cm
   title: "「ほろよい」、ながら飲みをアニメと実写の“二刀流”CMで訴求"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00095/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00095.jpg
   date: 2022-05
 - category: cm
   title: "JR東海、CMに33年ぶり深津絵里を起用 コロナ禍反映して反響"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00094/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00094.jpg
   date: 2022-04
 - category: cm
   title: "新垣結衣「おつかれ生です」は賭けだった クリエイターが語る"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00093/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00093.jpg
   date: 2022-03
 - category: cm
   title: "ぼる塾・あんりがアップで登場 正直屋のCM、好感度向上の仕掛け"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00092/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00092.jpg
   date: 2022-02
 - category: cm
   title: "PinterestのテレビCM 中条あやみ起用で国内検索量が32％増加"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00091/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00091.jpg
   date: 2022-02
 - category: cm
   title: "女王・満島ひかりと執事・松田龍平登場 UQのCM、転換の理由"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00090/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00090.jpg
   date: 2022-01
 - category: cm
   title: "木村拓哉のリポビタンD新CM 「僕らはみんな強くない」の意味"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00089/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00089.jpg
   date: 2021-09
 - category: cm
   title: "ニトリの「Nウォーム」、過去作からの伏線に視聴者を喜ばす工夫"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00088/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00088.jpg
   date: 2021-03
 - category: cm
   title: "「Nウォームはあたたかい」 ワンメッセージでCM好感度を獲得"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00087/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00087.jpg
   date: 2021-03
 - category: cm
   title: "ニトリ「Nウォーム」、サラリーマンの「あるある」で6年目に突入"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00086/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00086.jpg
   date: 2021-03
 - category: cm
   title: "チキンラーメンのCMは「トライしたくなる」食べ方提案に注力"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00085/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00085.jpg
   date: 2021-03
 - category: cm
   title: "「GREEN DA・KA・RA」、人気CMの秘訣は準備して待つアクシデント"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00082/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00082.jpg
   date: 2021-02
 - category: cm
   title: "「GREEN DA・KA・RA」も鼻歌から 自作曲でつなぐCMの世界観"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00081/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00081.jpg
   date: 2021-02
 - category: cm
   title: "ダカラちゃんとムギちゃんに、鉄分の“てっちゃん”加入の理由"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00080/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00080.jpg
   date: 2021-02
 - category: cm
   title: "ソフトバンク白戸家CM 長寿の理由は「7番バッターでいること」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00079/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00079.jpg
   date: 2021-01
 - category: cm
   title: "ソフトバンク、トヨタCMの二番煎じ避けた「5Gってドラえもん？」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00078/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00078.jpg
   date: 2021-01
 - category: cm
   title: "ドラえもんが白戸家と共演 ソフトバンク実写CMの狙い"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00077/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00077.jpg
   date: 2021-01
 - category: cm
   title: "キウイブラザーズに見る キャラの強みはブランド資産になること"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00076/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00076.jpg
   date: 2020-11
 - category: cm
   title: "ゼスプリ、地味なキウイを人気者に 有名キャラ200種を徹底研究"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00075/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00075.jpg
   date: 2020-11
 - category: cm
   title: "ゼスプリのキウイブラザーズ あえての60秒間長尺CMで共感を得る"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00074/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00074.jpg
   date: 2020-11
 - category: cm
   title: "キリンレモンのCM、若年層も40～50代もつかむキーワード「晴れ」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00073/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00073.jpg
   date: 2020-10
 - category: cm
   title: "キリンレモンのCM、クリエイターが意識する「誠実な二枚舌」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00072/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00072.jpg
   date: 2020-09
 - category: cm
   title: "キリンレモンのテレビCM、「元気になれる」魅力を歌の力で伝える"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00071/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00071.jpg
   date: 2020-09
 - category: cm
   title: "ポカリスエット 中高生97人のリモート撮影CM、成功の裏側"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00069/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00069.jpg
   date: 2020-08
 - category: cm
   title: "ポカリスエット 宮沢りえから汐谷友希まで美少女CMの分岐点"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00068/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00068.jpg
   date: 2020-08
 - category: cm
   title: "ポカリスエット コロナ禍で決まった「リモート合唱」CMの話題性"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00067/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00067.jpg
   date: 2020-08
 - category: cm
   title: "UQモバイル、目的に応じて動と静、テレビとウェブを使い分ける"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00066/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00066.jpg
   date: 2020-07
 - category: cm
   title: "UQモバイル、動かない違和感でブランドを印象付ける"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00065/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00065.jpg
   date: 2020-06
 - category: cm
   title: "深田恭子らが淋しい熱帯魚 UQモバイルがCM好感度ランク上昇"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00064/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00064.jpg
   date: 2020-06
 - category: cm
   title: "オープンハウス、田中みな実の表裏ないセリフがクリーンさを表現"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00063/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00063.jpg
   date: 2020-06
 - category: cm
   title: "オープンハウス、住宅関連CMに一石投じるコミカル路線で人気に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00061/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00061.jpg
   date: 2020-06
 - category: cm
   title: "オープンハウス、小学生の長瀬智也と清野菜名でCM好感度が上昇"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00062/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00062.jpg
   date: 2020-06
 - category: cm
   title: "ホットペッパーグルメのアフレコCM、データで判断できない面白さ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00058/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00058.jpg
   date: 2020-03
 - category: cm
   title: "ホットペッパーグルメの“殿堂入り作品”、SNS時代にこそウケる"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00060/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00060.jpg
   date: 2020-03
 - category: cm
   title: "ホットペッパーグルメ、「アフレコCM」復活で好感度トップ5入り"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00059/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00059.jpg
   date: 2020-03
 - category: cm
   title: "雪印メグミルクCM、“シズルカット”とダンスで「何回も見たい」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00057/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00057.jpg
   date: 2020-02
 - category: cm
   title: "雪印メグミルク、10秒のレンチンレシピを15秒CMでそのまま見せる"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00055/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00055.jpg
   date: 2020-02
 - category: cm
   title: "雪印メグミルク、チーズとダンスで心を溶かし作品別好感度1位に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00056/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00056.jpg
   date: 2020-02
 - category: cm
   title: "ジェームスの10秒CMは発明 クリエイターが語る2019年CM事情"
   url: "https://xtrend.nikkei.com/atcl/contents/watch/00013/00825/"
   media: "日経クロストレンド"
+  image: images/xt_watch_00013_00825.jpg
   date: 2020-01
 - category: cm
   title: "ブックオフ、寺田心の熱演で「本だけじゃないブックオフ」を訴求"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00054/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00054.jpg
   date: 2020-01
 - category: cm
   title: "花王がauに迫る 2019年CM事情をクリエイターが解説"
   url: "https://xtrend.nikkei.com/atcl/contents/watch/00013/00824/"
   media: "日経クロストレンド"
+  image: images/xt_watch_00013_00824.jpg
   date: 2020-01
 - category: cm
   title: "ブックオフ、CMのYouTube再生回数が1000万回を超えるヒットに"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00053/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00053.jpg
   date: 2020-01
 - category: cm
   title: "ブックオフ、9日間の放送のCMでACC賞グランプリ獲得"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00052/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00052.jpg
   date: 2020-01
 - category: cm
   title: "亀田製菓「柿の種」 ピーナツの比率なんて「どうでもいい！」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00051/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00051.jpg
   date: 2019-12
 - category: cm
   title: "消費者は企業のメッセージを信じない ハッピーターンの本音勝負"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00050/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00050.jpg
   date: 2019-12
 - category: cm
   title: "ハッピーターンの“本音”CM リニューアルなのに「変わってない」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00049/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00049.jpg
   date: 2019-12
 - category: cm
   title: "Spotify、60秒版CMがネットで拡散 ウェブでは長尺が好まれる"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00048/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00048.jpg
   date: 2019-10
 - category: cm
   title: "Spotify、CMで目指したサブスク時代の「NO MUSIC, NO LIFE.」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00047/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00047.jpg
   date: 2019-10
 - category: cm
   title: "Spotify、ウィット込めて描く「音楽愛」でCM好感度トップ10入り"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00046/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00046.jpg
   date: 2019-10
 - category: cm
   title: "花王・アタックZERO、「旬」と「これから」の俳優で人気CMに"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00044/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00044.jpg
   date: 2019-08
 - category: cm
   title: "花王・アタックZERO、“競合”はライバル企業の洗剤CMではない"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00045/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00045.jpg
   date: 2019-08
 - category: cm
   title: "花王・アタックZERO、洗剤CMの常識を覆して好感度1位に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00043/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00043.jpg
   date: 2019-08
 - category: cm
   title: "LINEモバイル、タレントがたくさん出ない非ストーリーCMで勝負"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00042/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00042.jpg
   date: 2019-07
 - category: cm
   title: "LINEモバイル、目指したのはストレートで分かりやすい表現"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00041/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00041.jpg
   date: 2019-07
 - category: cm
   title: "LINEモバイル、本田翼の替え歌＆ダンスでCM好感度トップ3入り"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00040/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00040.jpg
   date: 2019-07
 - category: cm
   title: "サントリー「金麦」、CMにタレントの自然体の魅力を生かす方法"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00039/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00039.jpg
   date: 2019-06
 - category: cm
   title: "サントリー「金麦」、木村拓哉起用は現代の顧客に合わせた大刷新"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00038/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00038.jpg
   date: 2019-06
 - category: cm
   title: "サントリー「金麦」、木村拓哉で長寿ブランドをリフレッシュ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00037/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00037.jpg
   date: 2019-06
 - category: cm
   title: "さけるグミ、カレーメシ…佐藤渉のカオスCMはなぜ心をつかむのか"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00173/00007/"
   media: "日経クロストレンド"
+  image: images/xt_18_00173_00007.jpg
   date: 2019-06
 - category: cm
   title: "DA PUMPコラボ含め4シリーズを展開 SUUMOのCM、成功の要因"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00036/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00036.jpg
   date: 2019-05
 - category: cm
   title: "リクルートのSUUMO、印象的な歌とモフモフキャラで親近感を演出"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00035/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00035.jpg
   date: 2019-05
 - category: cm
   title: "SUUMO、DA PUMPやヤバTとのコラボで銘柄別好感度トップ5入り"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00034/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00034.jpg
   date: 2019-05
 - category: cm
   title: "ヒノキヤ「Z空調」、商品訴求の“不快”を“快”に変える振り切り"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/040800032/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_040800032.jpg
   date: 2019-04
 - category: cm
   title: "ヒノキヤ「Z空調」、空調系CMの真逆を行くイメージ展開が奏功"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/040800033/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_040800033.jpg
   date: 2019-04
 - category: cm
   title: "ヒノキヤ「Z空調」、インパクト大のキャラと不条理感で好感度1位に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/040500031/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_040500031.jpg
   date: 2019-04
 - category: cm
   title: "クックドゥ、料理カットに食べっぷり…「おいしそう」の演出が要"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/030400029/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_030400029.jpg
   date: 2019-03
 - category: cm
   title: "クックドゥ、大家族で楽しく食べる中華の『共食価値』を強調"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/030400028/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_030400028.jpg
   date: 2019-03
 - category: cm
   title: "クックドゥ、竹内涼真＆浜辺美波の大家族もので過去最高売り上げ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/030400027/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_030400027.jpg
   date: 2019-03
 - category: cm
   title: "明治、人気CMシリーズを続ける中で「守るもの」と「変えるもの」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/012200026/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_012200026.jpg
   date: 2019-01
 - category: cm
   title: "明治、冬期限定CMの出稿量が減っても好感度上位をキープする秘訣"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/012200024/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_012200024.jpg
   date: 2019-01
 - category: cm
   title: "明治、新垣結衣の冬期限定チョコCMが2年連続好感度トップ3入り"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/012200025/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_012200025.jpg
   date: 2019-01
 - category: cm
   title: "個人の圧倒的な熱量が注がれたCMが人を動かす 2018年のCM事変"
   url: "https://xtrend.nikkei.com/atcl/contents/watch/00013/00200/"
   media: "日経クロストレンド"
+  image: images/xt_watch_00013_00200.jpg
   date: 2019-01
 - category: cm
   title: "ハズキルーペが常識を変えた？ クリエイターが語る2018年CM事変"
   url: "https://xtrend.nikkei.com/atcl/contents/watch/00013/00199/"
   media: "日経クロストレンド"
+  image: images/xt_watch_00013_00199.jpg
   date: 2019-01
 - category: cm
   title: "ハズキルーペ、スポンサーだから忖度しない姿勢が話題作を生んだ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/121700019/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_121700019.jpg
   date: 2018-12
 - category: cm
   title: "ハズキルーペ、広告費100億円“賭けて”開いた地上波CMの新境地"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/121700020/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_121700020.jpg
   date: 2018-12
 - category: cm
   title: "ハズキルーペのCMはトップが異例の「総監督」 CM好感度1位に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/121700018/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_121700018.jpg
   date: 2018-12
 - category: cm
   title: "ファミリーマート、入店音や店舗ポスター……ブランド資産も活用"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/112700016/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_112700016.jpg
   date: 2018-12
 - category: cm
   title: "ファミリーマート、ライバルは同業他社より前後に流れるCM"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/112800017/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_112800017.jpg
   date: 2018-12
 - category: cm
   title: "ファミリーマート、香取慎吾を起用で2作連続好感度トップ10に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/112700015/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_112700015.jpg
   date: 2018-12
 - category: cm
   title: "ニッスイ、クリエイターと企業の信頼関係が、斬新な企画への挑戦を後押し"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/110800014/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_110800014.jpg
   date: 2018-11
 - category: cm
   title: "ニッスイ、「ムロツヨシだらけ」のインパクトで好感度トップ10入り"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/110800013/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_110800013.jpg
   date: 2018-11
 - category: cm
   title: "ダイハツ躍進の裏にタブー無視のCM 好感度ランキング上位独占"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/100200012/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_100200012.jpg
   date: 2018-10
 - category: cm
   title: "ダイハツ、ちびまる子ちゃんCM 吉岡里帆を起用で好発進"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/100200011/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_100200011.jpg
   date: 2018-10
 - category: cm
   title: "エステー、タブーなき若手クリエーターのアイデアが人気CMを生む"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/092000010/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_092000010.jpg
   date: 2018-10
 - category: cm
   title: "エステー鹿毛氏、ビジネスとクリエイティブの間の振り子目指した"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/090500008/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_090500008.jpg
   date: 2018-09
 - category: cm
   title: "エステー、「力を入れない」ことに力を入れて7年ぶり好感度1位"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/090500007/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_090500007.jpg
   date: 2018-09
 - category: cm
   title: "伊右衛門CM、挑戦的なキャスティングで長寿シリーズに新風"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/072600006/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_072600006.jpg
   date: 2018-08
 - category: cm
   title: "伊右衛門CM、本木・宮沢の夫妻像の浸透が成功を下支え"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00005/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00005.jpg
   date: 2018-08
 - category: cm
   title: "伊右衛門CMの長寿シリーズに現代人登場、13年ぶり好感度1位"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00004/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00004.jpg
   date: 2018-08
 - category: cm
   title: "3人のクリエイターが富士通「arrows」CMに集結 仕事の進め方は？"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00003/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00003.jpg
   date: 2018-06
 - category: cm
   title: "富士通CM、小栗旬と山田孝之出演で狙った“異質”感"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00002/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00002.jpg
   date: 2018-06
 - category: cm
   title: "富士通CM、小栗旬と山田孝之出演の『割れない刑事』で大躍進"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00001/"
   media: "日経クロストレンド"
+  image: images/xt_18_00008_00001.jpg
   date: 2018-06
 
 # ---------- book ----------
@@ -1972,30 +2177,6 @@
   url: "https://bookplus.nikkei.com/atcl/catalog/22/11/07/00476/"
   image: images/book_09.jpg
   note: "豊嶋花、井本彩花インタビュー、「Z世代女優出演注目作品紹介」などを担当"
-- category: book
-  title: "BEST FATHER BOOK 2025（ベスト・ファーザー ブック2025）"
-  url: "https://onlineshop.mfu.or.jp/items/109403141"
-  image: images/bfb_2025.jpg
-  note: "DAIGO、原晋のインタビューを担当。"
-  date: 2025-06
-- category: book
-  title: "BEST FATHER BOOK 2024（ベスト・ファーザー ブック2024）"
-  url: "https://onlineshop.mfu.or.jp/items/86765597"
-  image: images/bfb_2024.jpg
-  note: "石原良純、鈴木おさむのインタビューを担当。"
-  date: 2024-06
-- category: book
-  title: "BEST FATHER BOOK 2023（ベスト・ファーザー ブック2023）"
-  url: "https://onlineshop.mfu.or.jp/items/75280411"
-  image: images/bfb_2023.jpg
-  note: "高橋克典、武藤敬司、桂宮治のインタビューを担当。"
-  date: 2023-06
-- category: book
-  title: "BEST FATHER BOOK 2022（ベスト・ファーザー ブック2022）"
-  url: "https://onlineshop.mfu.or.jp/items/63246684"
-  image: images/bfb_2022.jpg
-  note: "滝藤賢一、渡部暁斗のインタビューを担当。"
-  date: 2022-06
 
 # ---------- etc ----------
 - category: etc
@@ -2145,181 +2326,217 @@
   title: "アイドルが出席！ Pontaパスコンシェルジュ会議潜入レポ＆インタビュー"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01295/00005/"
   media: "日経クロストレンド"
+  image: images/xt_18_01295_00005.jpg
   date: 2025-12
 - category: etc
   title: "KDDI×SWEET STEADY アイドルと二人三脚で課題解決に取り組む"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01295/00004/"
   media: "日経クロストレンド"
+  image: images/xt_18_01295_00004.jpg
   date: 2025-12
 - category: etc
   title: "サントリー×CANDY TUNE TikTokでの発信力に期待"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01295/00002/"
   media: "日経クロストレンド"
+  image: images/xt_18_01295_00002.jpg
   date: 2025-12
 - category: etc
   title: "Netflixほか主要配信サービスが10周年 エンタメ界に与えた影響は？"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00960/00040/"
   media: "日経クロストレンド"
+  image: images/xt_18_00960_00040.jpg
   date: 2025-10
 - category: etc
   title: "二宮和也主演の『8番出口』ほか25年8月度の注目映画3選"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00123/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00123.jpg
   date: 2025-08
 - category: etc
   title: "『国宝』の吉沢亮主演で実写化したバンパイア“コメディー”映画"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00110/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00110.jpg
   date: 2025-07
 - category: etc
   title: "『スーパーマン』ほか25年7月度の注目映画3選"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00109/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00109.jpg
   date: 2025-07
 - category: etc
   title: "『リロ＆スティッチ』の実写版ほか25年6月度の注目映画3選"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00101/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00101.jpg
   date: 2025-06
 - category: etc
   title: "「推し活ランキング2025春」300位までを公開 トップブランド分析も"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01164/00005/"
   media: "日経クロストレンド"
+  image: images/xt_18_01164_00005.jpg
   date: 2025-05
 - category: etc
   title: "アイドル・エンタメ「推し活日数マップ」 アイマス、Fateらゲーム系上位"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01164/00004/"
   media: "日経クロストレンド"
+  image: images/xt_18_01164_00004.jpg
   date: 2025-05
 - category: etc
   title: "“もっとお金を使いたい推し”1位はBABYMETAL 1万円に迫る勢い"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01164/00003/"
   media: "日経クロストレンド"
+  image: images/xt_18_01164_00003.jpg
   date: 2025-05
 - category: etc
   title: "アイドル・エンタメ「推し熱量マップ」 積極推し2位はINI、1位は…"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01164/00002/"
   media: "日経クロストレンド"
+  image: images/xt_18_01164_00002.jpg
   date: 2025-05
 - category: etc
   title: "エンタメ「推し年齢マップ」 300タイトルを網羅 ポケモン、大谷翔平、ちいかわ…"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01164/00001/"
   media: "日経クロストレンド"
+  image: images/xt_18_01164_00001.jpg
   date: 2025-05
 - category: etc
   title: "『ミッション：インポッシブル』の新作ほか25年5月度の注目映画"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00097/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00097.jpg
   date: 2025-05
 - category: etc
   title: "トム・ハンクス主演で話題 『HERE 時を越えて』ほか25年4月の注目映画"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00081/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00081.jpg
   date: 2025-04
 - category: etc
   title: "大ヒットミュージカルの映画版ほか2025年3月度の注目映画"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00069/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00069.jpg
   date: 2025-03
 - category: etc
   title: "ドリームワークスの新作ほか2025年2月度の注目映画3選"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00057/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00057.jpg
   date: 2025-02
 - category: etc
   title: "若き日のD・トランプを描く話題作ほか2025年1月度の注目映画"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00049/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00049.jpg
   date: 2025-01
 - category: etc
   title: "24年11月の注目映画3本 ニコラス・ケイジ演じる教授が何百万人もの夢に"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00031/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00031.jpg
   date: 2024-11
 - category: etc
   title: "24年10月の注目映画3本 『美しい彼』監督と伊藤万理華がタッグ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00018/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00018.jpg
   date: 2024-10
 - category: etc
   title: "24年9月の注目映画3本 吉沢亮主演でろうの両親を持つ青年の成長描く"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00008/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00008.jpg
   date: 2024-09
 - category: etc
   title: "24年8月の注目映画3本 安部公房の「箱男」、27年越しの映画化が実現"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00006/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00006.jpg
   date: 2024-08
 - category: etc
   title: "タレントパワーランキング2024 前年からスコア伸ばした急上昇1位はあの4人組"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01041/00002/"
   media: "日経クロストレンド"
+  image: images/xt_18_01041_00002.jpg
   date: 2024-08
 - category: etc
   title: "タレントパワーランキング2024 総勢1280組、「トップ10」に入った著名人は？"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01041/00001/"
   media: "日経クロストレンド"
+  image: images/xt_18_01041_00001.jpg
   date: 2024-08
 - category: etc
   title: "注目の映画3本 デッドプールの最新作はウルヴァリンと共闘？"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01029/00001/"
   media: "日経クロストレンド"
+  image: images/xt_18_01029_00001.jpg
   date: 2024-07
 - category: etc
   title: "フジテレビ 世界進出へ米・中・韓企業とドラマなどを共同制作"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00988/00006/"
   media: "日経クロストレンド"
+  image: images/xt_18_00988_00006.jpg
   date: 2024-04
 - category: etc
   title: "カンヌ2冠＆アカデミー候補 世界へ通じた『PERFECT DAYS』"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00988/00008/"
   media: "日経クロストレンド"
+  image: images/xt_18_00988_00008.jpg
   date: 2024-04
 - category: etc
   title: "日本エンタメを変革するコンテンツスタジオBABEL LABELが目指す未来"
   url: "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/01431/"
   media: "日経クロストレンド"
+  image: images/xt_casestudy_00012_01431.jpg
   date: 2024-04
 - category: etc
   title: "フジテレビvsテレ朝の時代じゃない TVer強化のマーケ戦略"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00982/00006/"
   media: "日経クロストレンド"
+  image: images/xt_18_00982_00006.jpg
   date: 2024-04
 - category: etc
   title: "ABEMA広告収入が1.3倍に コネクテッドTV視聴拡大、3つのフェーズ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00982/00005/"
   media: "日経クロストレンド"
+  image: images/xt_18_00982_00005.jpg
   date: 2024-04
 - category: etc
   title: "YouTube「テレビで見る」が3800万人突破 “脱地上波”の広告も獲得へ"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00982/00001/"
   media: "日経クロストレンド"
+  image: images/xt_18_00982_00001.jpg
   date: 2024-04
 - category: etc
   title: "推しのために「もっと使いたい」金額調査 月1万円以上は6ブランド"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00983/00002/"
   media: "日経クロストレンド"
+  image: images/xt_18_00983_00002.jpg
   date: 2024-04
 - category: etc
   title: "“推し”ブランドを世代・性別でマッピング、女性推し100％は…"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00983/00001/"
   media: "日経クロストレンド"
+  image: images/xt_18_00983_00001.jpg
   date: 2024-04
 - category: etc
   title: "インバウンド＆MZ世代人気の渋谷パルコ 目標年商1.6倍を記録"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00607/00024/"
   media: "日経クロストレンド"
+  image: images/xt_18_00607_00024.jpg
   date: 2024-03
 - category: etc
   title: "映像トレンド 「監督」は新しい才能続々、俳優は「海ドラ」で主演も"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00930/00009/"
   media: "日経クロストレンド"
+  image: images/xt_18_00930_00009.jpg
   date: 2023-12
 - category: etc
   title: "1位「鬼滅の刃」 自由回答で聞いた23年上半期“推し”ランキング"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00864/00001/"
   media: "日経クロストレンド"
+  image: images/xt_18_00864_00001.jpg
   date: 2023-07
 - category: etc
   title: "「下着をつけないで現場に来れますか？」よりリアルに撮るために、インティマシー・コーディネーターが心がけていることとは"
@@ -2335,6 +2552,7 @@
   title: "20代俳優ブレイク導く監督11人 彼らの作品から注目株を探ると…"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00699/00003/"
   media: "日経クロストレンド"
+  image: images/xt_18_00699_00003.jpg
   date: 2022-09
 - category: etc
   title: "「我が警察人生に悔いあり」未解決事件題材の映画に主演した元刑事の思い"
@@ -2345,14 +2563,17 @@
   title: "ホリプロデジタル 30歳社長が描く「芸能人3.0」への成長戦略"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00362/00012/"
   media: "日経クロストレンド"
+  image: images/xt_18_00362_00012.jpg
   date: 2020-11
 - category: etc
   title: "共感を生む動画とは？ 注目クリエイターが導き出した3つの法則"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00362/00007/"
   media: "日経クロストレンド"
+  image: images/xt_18_00362_00007.jpg
   date: 2020-11
 - category: etc
   title: "川村元気氏 ヒットの秘訣は「要素の掛け算」と「集合的無意識」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00027/00006/"
   media: "日経クロストレンド"
+  image: images/xt_18_00027_00006.jpg
   date: 2018-11
