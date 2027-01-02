@@ -119,11 +119,6 @@
   media: "日経クロストレンド"
   image: images/actor_10.jpg
 - category: actors
-  title: "影山優佳 家族との思い出はキャンプ場！ 「トリケラトプスがトリケラトプス過ぎて…」"
-  url: "https://abc-magazine.asahi.co.jp/post-56890/"
-  media: "ABCマガジン"
-  image: images/actor_11.jpg
-- category: actors
   title: "板谷由夏が「食らいついていかないと」と感じた桐谷健太の佇まいとは・・・"
   url: "https://abc-magazine.asahi.co.jp/post-50535/"
   media: "ABCマガジン"
@@ -134,6 +129,16 @@
   media: "タレントパワーランキング"
   image: images/tp_next-nakazawamotoki.jpg
   date: 2025-10
+- category: actors
+  title: "影山優佳　「何で？何で？」と質問ばかりしていた子ども時代"
+  media: "ABCマガジン"
+  date: 2025-07
+- category: actors
+  title: "影山優佳　家族との思い出はキャンプ場！　「トリケラトプスがトリケラトプス過ぎて…」"
+  url: "https://abc-magazine.asahi.co.jp/post-56890/"
+  media: "ABCマガジン"
+  image: images/actor_11.jpg
+  date: 2025-07
 - category: actors
   title: "瞬発力で20代、30代を生きた稲垣吾郎 50代の「今が一番幸せ」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01100/00009/"
@@ -146,6 +151,14 @@
   media: "タレントパワーランキング"
   image: images/tp_next-hondakyoya.jpg
   date: 2025-06
+- category: actors
+  title: "でんでん 「楽に見せようと思ったら、やっぱ力んでないとダメ」　相田みつをさんの言う「力を入れて、力まず」が好きな言葉"
+  media: "ABCマガジン"
+  date: 2025-05
+- category: actors
+  title: "でんでん　憧れは名優・渥美清「弟子入りしようと思って、福岡からカバン3つぶらさげて行ったんだけど・・・」"
+  media: "ABCマガジン"
+  date: 2025-05
 - category: actors
   title: "板垣李光人 GP帯連ドラ初主演への思い、プレッシャーと責任感"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01127/00005/"
@@ -171,16 +184,40 @@
   image: images/tp_next-shionoakihisa.jpg
   date: 2024-12
 - category: actors
+  title: "大河ドラマ女優・見上愛　「エゴサを全くしないんですけど・・・」反響がすごかった大河ドラマ"
+  media: "ABCマガジン"
+  date: 2024-11
+- category: actors
+  title: "大河ドラマで脚光！見上愛　昨年卒業！大学では演出家を目指していた！？"
+  media: "ABCマガジン"
+  date: 2024-11
+- category: actors
+  title: "朝ドラ出演俳優・望月歩　「嵐のメンバーになりたかった・・・」俳優を目指す意外なきっかけ"
+  media: "ABCマガジン"
+  date: 2024-11
+- category: actors
+  title: "朝ドラ出演俳優・望月歩　「菅田将暉さんと同じ」と語る、ご飯のときに飲む意外な飲み物！？"
+  media: "ABCマガジン"
+  date: 2024-11
+- category: actors
   title: "2024年後半に主演作が3本公開！ 寛一郎のタレントパワーを徹底分析"
   url: "https://tpranking.com/next-kanichiro"
   media: "タレントパワーランキング"
   image: images/tp_next-kanichiro.jpg
   date: 2024-09
 - category: actors
+  title: "田中美佐子　「私、人に嫌と言えないタイプなんですよ・・・」"
+  media: "ABCマガジン"
+  date: 2024-09
+- category: actors
   title: "芦田愛菜がタレントパワー女優2位 人気女優へ成長できた成功要因とは"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01041/00014/"
   media: "日経クロストレンド"
   image: images/xt_18_01041_00014.jpg
+  date: 2024-08
+- category: actors
+  title: "田中美佐子　「生きるって、こういうことかな」"
+  media: "ABCマガジン"
   date: 2024-08
 - category: actors
   title: "磯村勇斗 助演男優賞を席巻、「苦しくても、役者はやめられない」"
@@ -194,6 +231,14 @@
   media: "タレントパワーランキング"
   image: images/tp_takanoakira.jpg
   date: 2024-06
+- category: actors
+  title: "「奇跡の60代」女優・筒井真理子　「知られたくない過去・・・」"
+  media: "ABCマガジン"
+  date: 2024-05
+- category: actors
+  title: "「奇跡の60代」女優・筒井真理子　いつまでも変わらぬ美しさの秘訣「ベッドの横に・・・」"
+  media: "ABCマガジン"
+  date: 2024-05
 - category: actors
   title: "『アンメット』杉咲花 オペ室で手術を見学し脳外科医役に備える"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00897/00038/"
@@ -282,6 +327,7 @@
   title: "「セフレという状態でしか埋められない事情もある」 女優・行平あい佳が体現する、年齢を重ねた女性の切なさとエロス"
   url: "https://shueisha.online/articles/-/148149"
   media: "集英社オンライン"
+  image: "images/sh_148149.jpg"
   date: 2023-07
 - category: actors
   title: "10代俳優部門トップ10の常連・窪塚愛流、タレントパワーとイメージとは？"
@@ -920,13 +966,13 @@
   title: "日経トレンディ2027年1月号"
   url: "https://xtrend.nikkei.com/atcl/tre/mag/backnumber/202701/"
   image: images/magazine_15.jpg
-  note: "「来年の顔」K（&TEAM）の原稿を担当"
+  note: "「2027年の顔」&TEAMのKさんインタビューを担当。"
   date: 2026-12
 - category: magazine
   title: "日経トレンディ2026年12月号"
   url: "https://books.rakuten.co.jp/rb/18864878/"
   image: images/magazine_13.jpg
-  note: "M!LKのインタビューを担当"
+  note: "「2026年の音」M!LK全員インタビューを担当。"
   date: 2026-11
 - category: magazine
   title: "日経エンタテインメント！2026年12月号"
@@ -1045,6 +1091,12 @@
   url: "https://onlineshop.mfu.or.jp/items/109403141"
   image: images/bfb_2025.jpg
   note: "DAIGOさん、原晋さんインタビューを担当"
+  date: 2025-06
+- category: magazine
+  title: "日経トレンディ2025年7月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/atcl/mag/060200163/"
+  image: images/tre_2025-07.jpg
+  note: "稲垣吾郎さんインタビューを担当。"
   date: 2025-06
 - category: magazine
   title: "日経エンタテインメント！2025年6月号"
@@ -1179,6 +1231,12 @@
   note: "海外進出特集で北野武監督、椎名保氏にインタビュー。『ゴジラ-1.0』の山崎貴監督、『怪物の木こり』の三池崇史監督にインタビュー。"
   date: 2023-11
 - category: magazine
+  title: "日経トレンディ2023年12月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/atcl/mag/102900129/"
+  image: images/tre_2023-12.jpg
+  note: "「2024年の顔」佐野勇斗さんインタビューを担当。"
+  date: 2023-11
+- category: magazine
   title: "日経エンタテインメント！2023年11月号"
   url: "https://project.nikkeibp.co.jp/ent/monthly/2023/11/"
   image: images/ent_2023-11.jpg
@@ -1257,6 +1315,12 @@
   note: "連載「マンスリーセレクション邦画」で『ある男』の石川慶監督にインタビュー。連載「CMフォーカス」では福部明浩CDに取材し、クラシエ「いち髪」を紹介。"
   date: 2022-11
 - category: magazine
+  title: "日経トレンディ2022年12月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/atcl/mag/110300110/"
+  image: images/tre_2022-12.jpg
+  note: "「2022年の顔」間宮祥太朗さんインタビューを担当。"
+  date: 2022-11
+- category: magazine
   title: "日経エンタテインメント！2022年11月号"
   url: "https://project.nikkeibp.co.jp/ent/monthly/2022/11/"
   image: images/ent_2022-11.jpg
@@ -1290,34 +1354,86 @@
   title: "Pen No.520「新しい住みかの見つけ方」"
   url: "https://www.pen-online.jp/magazine/pen/520-howtofindanewhome.html"
   image: images/pen_520.jpg
+  note: "特集・新しい住みかの見つけ方「東京都↔山梨県 ｜子どもも大人も成長させる、ふたつの居場所」のインタビューを担当"
   date: 2021-09
 - category: magazine
   title: "Pen No.519「ヒットの秘密」"
   url: "https://www.pen-online.jp/magazine/pen/519-hitofsecret.html"
   image: images/pen_519.jpg
+  note: "特集・ヒットの秘密「話題の映像を手がける、3人のクリエイター　─林 響太朗　清水恵介　栗林和明」のインタビューを担当"
   date: 2021-08
 - category: magazine
   title: "Pen No.518「コーヒーとグリーン、ときどきポッドキャスト」"
   url: "https://www.pen-online.jp/magazine/pen/518-coffee.html"
   image: images/pen_518.jpg
+  note: "「『ヒプマイ』を通じ、個としての力で僕らは勝負する 天﨑滉平×木村 昴×石谷春貴」インタビューを担当"
   date: 2021-07
+- category: magazine
+  title: "日経トレンディ2021年6月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/atcl/mag/043000078/"
+  image: images/tre_2021-06.jpg
+  note: "奈緒さんインタビューを担当。"
+  date: 2021-05
 - category: magazine
   title: "Pen No.511「女優。」"
   url: "https://www.pen-online.jp/magazine/pen/511-actress.html"
   image: images/pen_511.jpg
+  note: "特集・女優「廣木隆一／新城毅彦／三木孝浩『胸キュン3巨匠』」インタビューを担当"
   date: 2021-02
 - category: magazine
   title: "Pen No.508「腕時計と文具。」"
   url: "https://www.pen-online.jp/magazine/pen/508-watch.html"
   image: images/pen_508.jpg
+  note: "連載・想像の挑戦者たち　白武ときおさんインタビューを担当"
   date: 2020-12
 - category: magazine
   title: "Pen No.506「人生に必要なのは、心に響く本。」"
   url: "https://www.pen-online.jp/magazine/pen/506-hibikuhon.html"
   image: images/pen_506.jpg
+  note: "特集・心に響く本。　吉田鋼太郎さん、加瀬亮さんインタビューを担当"
   date: 2020-11
 
 # ---------- cm ----------
+- category: magazine
+  title: "日経トレンディ2020年12月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/atcl/mag/110400063/"
+  image: images/tre_2020-12.jpg
+  note: "「2020年の顔」田中みな実さんインタビューを担当。"
+  date: 2020-11
+- category: magazine
+  title: "日経トレンディ2019年12月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/atcl/mag/102500038/"
+  image: images/tre_2019-12.jpg
+  note: "「2019年の顔」中条あやみさんインタビューを担当。"
+  date: 2019-11
+- category: magazine
+  title: "日経トレンディ2019年6月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/atcl/mag/070900011/"
+  image: images/tre_2019-06.jpg
+  note: "「令和のヒットをつくる人」上白石萌歌さんと、CMディレクターの佐藤渉氏インタビューを担当。"
+  date: 2019-05
+- category: magazine
+  title: "日経トレンディ2018年12月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/atcl/mag/072100019/"
+  image: images/tre_2018-12.jpg
+  note: "「2019年の顔」中村倫也さんインタビューを担当。"
+  date: 2018-11
+- category: magazine
+  title: "日経トレンディ2018年7月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/atcl/mag/072100025/"
+  image: images/tre_2018-07.jpg
+  note: "香取慎吾さんインタビュー「『新しい地図』の描き方」とクリエーター座談会「新しい地図は、試合だ」を担当。出席者は多田琢氏、山崎隆明氏、権八成裕氏。"
+  date: 2018-06
+- category: magazine
+  title: "日経トレンディ2017年12月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/?bn=mag&P=1&M=24"
+  note: "「2017年の顔」竹内涼真さん、みやぞんさんインタビューを担当。"
+  date: 2017-11
+- category: magazine
+  title: "日経トレンディ2016年12月号"
+  url: "https://info.nikkeibp.co.jp/media/TRE/?bn=mag&P=1&M=24"
+  note: "「2016年の顔」高畑充希さんインタビューを担当。"
+  date: 2016-11
 - category: cm
   title: "日経エンタテインメント！ CMフォーカス「目黒蓮起用で認知度を大幅上昇 モトローラ、日本独自CM展開の裏側」"
   url: "https://xtrend.nikkei.com/atcl/contents/18/00008/00140/?ST=nxr_thm_ent&i_cid=nbpnxr_toptre_new"
@@ -2373,16 +2489,6 @@
   media: "日経クロストレンド"
   image: images/etc_16.jpg
 - category: etc
-  title: "ドラマレビュー『アイのない恋人たち』第1話"
-  url: "https://abc-magazine.asahi.co.jp/post-14859/"
-  media: "ABCマガジン"
-  image: images/etc_17.jpg
-- category: etc
-  title: "ドラマレビュー『18歳、新妻、不倫します。』第1話"
-  url: "https://abc-magazine.asahi.co.jp/post-8916/"
-  media: "ABCマガジン"
-  image: images/etc_18.jpg
-- category: etc
   title: "アイドルが出席！ Pontaパスコンシェルジュ会議潜入レポ＆インタビュー"
   url: "https://xtrend.nikkei.com/atcl/contents/18/01295/00005/"
   media: "日経クロストレンド"
@@ -2640,3 +2746,83 @@
   media: "日経クロストレンド"
   image: images/xt_18_00027_00006.jpg
   date: 2018-11
+- category: review
+  title: "曲がりくねった道を歩んだアラサー男女7人 自分らしく生きるために出した愛の答えとは？ 「アイのない恋人たち」最終話"
+  media: "ABCマガジン"
+  date: 2024-03
+- category: review
+  title: "恋愛、親子愛、夫婦愛……多様な「アイ」のラブストーリーで最終章へ 「アイのない恋人たち」第８話"
+  media: "ABCマガジン"
+  date: 2024-03
+- category: review
+  title: "ドン底から上がり始めた7人。岡崎紗絵、成海璃子、深川麻衣、佐々木希が輝きを増す　毎週日曜よる１０時放送中！「アイのない恋人たち」第７話"
+  media: "ABCマガジン"
+  date: 2024-03
+- category: review
+  title: "さまよう7人はどこに向かう？ 群像劇の「波状効果」でとめどない涙が…！ 毎週日曜よる１０時放送中！「アイのない恋人たち」第６話"
+  media: "ABCマガジン"
+  date: 2024-02
+- category: review
+  title: "スピード婚は良いのか？悪いのか？　家族の同意を得ず突き進んだ結果・・・ドラマ『アイのない恋人たち』第５話"
+  media: "ABCマガジン"
+  date: 2024-02
+- category: review
+  title: "「付き合うって何？」「結婚とは？」テツガク的問いと “多様性”が恋愛ドラマを盛り上げる　毎週日曜よる１０時放送中！「アイのない恋人たち」第４話"
+  media: "ABCマガジン"
+  date: 2024-02
+- category: review
+  title: "男性経験なしのアラサー女性が「さわってください」と爆弾発言！？ 初の触れ合いは名画のように…… 毎週日曜よる10時放送中！「アイのない恋人たち」第３話"
+  media: "ABCマガジン"
+  date: 2024-02
+- category: review
+  title: "本音でつながりを深めていくアラサー男女の姿が胸を打つ　遊川和彦 脚本「アイのない恋人たち」第2話"
+  media: "ABCマガジン"
+  date: 2024-01
+- category: review
+  title: "「スマホのおかげで何でも簡単になったはずなのに…」　“時代”を突いた台詞も 遊川和彦シナリオならではの「アイのない恋人たち」第1話"
+  url: "https://abc-magazine.asahi.co.jp/post-14859/"
+  media: "ABCマガジン"
+  image: images/etc_17.jpg
+  date: 2024-01
+- category: review
+  title: "結婚、離婚、そして一周回ってタイトル通りになる“ウルトラC”を見せた感動のフィナーレ！ 『18歳、新妻、不倫します。』最終話"
+  media: "ABCマガジン"
+  date: 2023-12
+- category: review
+  title: "18歳の新妻に注ぐのは愛か、復讐か。究極の選択の果てに主人公が下した決断とは？『18歳、新妻、不倫します。』第9話"
+  media: "ABCマガジン"
+  date: 2023-12
+- category: review
+  title: "18歳の新妻と結婚した本当の理由とは？ ドラマチックな復讐劇の始まりに震撼する『18歳、新妻、不倫します。』第8話"
+  media: "ABCマガジン"
+  date: 2023-12
+- category: review
+  title: "ポップなラブコメから、思いも寄らぬサスペンスドラマへ？「新章突入」に衝撃の『18歳、新妻、不倫します。』第7話"
+  media: "ABCマガジン"
+  date: 2023-11
+- category: review
+  title: "「初夜」の直後、幸せの絶頂にある18歳新妻と夫に暗雲が近づく『18歳、新妻、不倫します。』第6話"
+  media: "ABCマガジン"
+  date: 2023-11
+- category: review
+  title: "初夜にして初エッチ。温泉旅館で18歳の新妻が“女性”に目覚める『18歳、新妻、不倫します。』第5話"
+  media: "ABCマガジン"
+  date: 2023-11
+- category: review
+  title: "新妻に年下イケメンが急接近！ライバル登場に嫉妬心が燃え上がった夫が深夜に「獣」と化す!?『18歳、新妻、不倫します。』第４話"
+  media: "ABCマガジン"
+  date: 2023-11
+- category: review
+  title: "「今日、初夜を迎えましょう」。恋のABCに目覚めた新妻が、夫のために一肌脱ぐ決意をする『18歳、新妻、不倫します。』第3話"
+  media: "ABCマガジン"
+  date: 2023-10
+- category: review
+  title: "18歳の新妻に迫る「不倫」の影！ ハイスペ夫の愛と嫉妬が渦巻く『18歳、新妻、不倫します。』第2話"
+  media: "ABCマガジン"
+  date: 2023-10
+- category: review
+  title: "18歳の、新妻が、不倫？ 衝撃的なタイトルの謎が解き明かされる怒濤の『18歳、新妻、不倫します。』第1話"
+  url: "https://abc-magazine.asahi.co.jp/post-8916/"
+  media: "ABCマガジン"
+  image: images/etc_18.jpg
+  date: 2023-10

@@ -325,3 +325,8 @@ mark.mk-coral{background-image:linear-gradient(var(--coral),var(--coral));color:
 .ni-media{font-size:.7rem;letter-spacing:.06em;opacity:.85;margin-top:6px}
 .tile-date{margin-left:.7em;opacity:.9}
 .tile-media .tile-date:first-child{margin-left:0}
+
+.pf-stats-2{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:22px}
+.pf-stats b small{font-size:.9rem;margin-left:4px;font-weight:600}
+.tile-nolink .tile-play{display:none}
+@media (max-width:640px){.pf-stats-2{grid-template-columns:1fr 1fr}}

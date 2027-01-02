@@ -64,8 +64,8 @@ layout: null
 <nav class="bar" id="bar">
   <a class="bar-logo" href="#top">TAKAHIRO TOMARI</a>
   <div class="bar-links">
-    <a href="#message"><span data-l="ja">想い</span><span data-l="en">Message</span></a>
-    <a href="#works"><span data-l="ja">実績</span><span data-l="en">Works</span></a>
+    <a href="#message">Message</a>
+    <a href="#works">Works</a>
     <a href="#profile"><span data-l="ja">プロフィール</span><span data-l="en">Profile</span></a>
     <a href="#interviewees"><span data-l="ja">インタビュー実績</span><span data-l="en">Interviews</span></a>
     <button class="lang" id="lang" type="button" aria-label="日本語 / English"><span class="lj">JP</span><span class="le">EN</span></button>
@@ -133,7 +133,7 @@ layout: null
         {%- for w in items -%}
         {%- assign men = "" -%}
         {%- for m in site.data.media -%}{%- if m.ja == w.media -%}{%- assign men = m.en -%}{%- endif -%}{%- endfor -%}
-        <a class="tile reveal shape-{{ c.shape }}{% if forloop.index > 8 %} is-extra{% endif %}" href="{{ w.url }}" target="_blank" rel="noopener">
+        {%- if w.url -%}<a class="tile reveal shape-{{ c.shape }}{% if forloop.index > 8 %} is-extra{% endif %}" href="{{ w.url }}" target="_blank" rel="noopener">{%- else -%}<div class="tile tile-nolink reveal shape-{{ c.shape }}{% if forloop.index > 8 %} is-extra{% endif %}">{%- endif -%}
           <span class="tile-play" aria-hidden="true"></span>
           {%- assign dstr = w.date | replace: "-", "." -%}
           {%- if w.image -%}
@@ -146,7 +146,7 @@ layout: null
             <span class="tile-title">{{ w.title }}</span>
             {%- if w.note -%}<span class="tile-note">{{ w.note }}</span>{%- endif -%}
           </span>
-        </a>
+        {%- if w.url -%}</a>{%- else -%}</div>{%- endif -%}
         {%- endfor -%}
       </div>
       {%- if items.size > 8 -%}
@@ -170,6 +170,10 @@ layout: null
         <li><span class="tl-y">2004</span><span><span data-l="ja">フリーのライター／インタビュアーとして独立</span><span data-l="en">Went freelance as a writer and interviewer</span></span></li>
         <li><span class="tl-y">Now</span><span><span data-l="ja">日経エンタテインメント！、キネマ旬報ほか、雑誌・Webで取材・執筆</span><span data-l="en">Writes for Nikkei Entertainment!, Kinema Junpo and other magazines and websites</span></span></li>
       </ol>
+      <div class="pf-stats pf-stats-2">
+        <p><b><span class="count" data-to="{{ works | size }}">0</span><small><span data-l="ja">本</span><span data-l="en"></span></small></b><span><span data-l="ja">掲載実績（抜粋）</span><span data-l="en">selected works</span></span></p>
+        <p><b><span class="count" data-to="1000">0</span><small><span data-l="ja">人以上</span><span data-l="en">+</span></small></b><span><span data-l="ja">取材実績</span><span data-l="en">people interviewed</span></span></p>
+      </div>
     </div>
   </div>
 </section>
