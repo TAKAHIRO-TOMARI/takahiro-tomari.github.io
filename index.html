@@ -95,7 +95,7 @@ layout: null
   {%- assign latest = works | where: "category", rid | first -%}
   <div class="role" style="--bg:{{ rolecolors[forloop.index0] }}">
     <div class="deck{% if rc.shape == 'tall' %} deck-tall{% endif %}">
-      {%- assign top3 = works | where: "category", rid -%}
+      {%- assign top3 = works | where: "category", rid | where_exp: "w", "w.image" -%}
       {%- for w in top3 limit: 3 -%}
       <a class="dcard dc{{ forloop.index }}" href="{{ w.url }}" target="_blank" rel="noopener">
         <span class="dimg"><img src="{{ w.image }}" alt="" loading="lazy"></span>
@@ -118,6 +118,7 @@ layout: null
         <button class="tab is-active" data-filter="all"><span data-l="ja">すべて</span><span data-l="en">All</span><em>{{ works | size }}</em></button>
         {%- for c in cats -%}
         {%- assign n = works | where: "category", c.id | size -%}
+        {%- if n == 0 -%}{%- continue -%}{%- endif -%}
         <button class="tab" data-filter="{{ c.id }}"><span data-l="ja">{{ c.label }}</span><span data-l="en">{{ c.en }}</span><em>{{ n }}</em></button>
         {%- endfor -%}
       </div>
@@ -125,6 +126,7 @@ layout: null
 
     {%- for c in cats -%}
     {%- assign items = works | where: "category", c.id -%}
+    {%- if items.size == 0 -%}{%- continue -%}{%- endif -%}
     <div class="group" data-cat="{{ c.id }}">
       <h3 class="group-title reveal"><span class="gt-box"><span data-l="ja">{{ c.label }}</span><span data-l="en">{{ c.en }}</span></span><span class="gt-en" data-l="ja">{{ c.en }}</span><span class="gt-n">{{ items.size }}</span></h3>
       <div class="tiles">
@@ -133,9 +135,14 @@ layout: null
         {%- for m in site.data.media -%}{%- if m.ja == w.media -%}{%- assign men = m.en -%}{%- endif -%}{%- endfor -%}
         <a class="tile reveal shape-{{ c.shape }}{% if forloop.index > 8 %} is-extra{% endif %}" href="{{ w.url }}" target="_blank" rel="noopener">
           <span class="tile-play" aria-hidden="true"></span>
+          {%- assign dstr = w.date | replace: "-", "." -%}
+          {%- if w.image -%}
           <span class="tile-img"><img src="{{ w.image }}" alt="" loading="lazy"></span>
+          {%- else -%}
+          <span class="tile-img tile-noimg"><span class="ni-year">{{ dstr | slice: 0, 4 }}</span><span class="ni-media">{% if w.media %}<span data-l="ja">{{ w.media }}</span><span data-l="en">{% if men != "" %}{{ men }}{% else %}{{ w.media }}{% endif %}</span>{% endif %}</span></span>
+          {%- endif -%}
           <span class="tile-txt">
-            {%- if w.media -%}<span class="tile-media"><span data-l="ja">{{ w.media }}</span><span data-l="en">{% if men != "" %}{{ men }}{% else %}{{ w.media }}{% endif %}</span></span>{%- endif -%}
+            {%- if w.media or w.date -%}<span class="tile-media">{% if w.media %}<span data-l="ja">{{ w.media }}</span><span data-l="en">{% if men != "" %}{{ men }}{% else %}{{ w.media }}{% endif %}</span>{% endif %}{% if w.date %}<span class="tile-date">{{ dstr }}</span>{% endif %}</span>{%- endif -%}
             <span class="tile-title">{{ w.title }}</span>
             {%- if w.note -%}<span class="tile-note">{{ w.note }}</span>{%- endif -%}
           </span>

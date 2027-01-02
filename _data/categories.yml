@@ -23,3 +23,7 @@
   label: エンタメビジネス・その他
   en: Business & Features
   shape: wide
+- id: review
+  label: レビュー
+  en: Reviews
+  shape: wide

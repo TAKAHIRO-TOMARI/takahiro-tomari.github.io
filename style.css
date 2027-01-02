@@ -319,3 +319,9 @@ mark.mk-coral{background-image:linear-gradient(var(--coral),var(--coral));color:
 .shape-tall .tile-img img{width:auto;height:auto;max-width:100%;max-height:100%;margin:0;aspect-ratio:auto;object-fit:contain}
 .deck-tall .dimg{aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;background:var(--white)}
 .deck-tall .dimg img{width:auto;height:auto;max-width:100%;max-height:100%;aspect-ratio:auto;object-fit:contain}
+/* ---- text-only tiles (no image) and dates ---- */
+.tile-noimg{display:flex !important;flex-direction:column;justify-content:flex-end;aspect-ratio:16/10;padding:14px 16px !important;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.ni-year{font-family:var(--latin);font-weight:700;font-size:clamp(2rem,4.2vw,3.2rem);line-height:1;letter-spacing:.02em;opacity:.95}
+.ni-media{font-size:.7rem;letter-spacing:.06em;opacity:.85;margin-top:6px}
+.tile-date{margin-left:.7em;opacity:.9}
+.tile-media .tile-date:first-child{margin-left:0}
