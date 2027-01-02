@@ -667,6 +667,7 @@
   title: "吉田鋼太郎が考える、シェイクスピアの魅力。"
   url: "https://www.pen-online.jp/article/007423.html"
   media: "Pen Online"
+  image: images/pen_007423.jpg
   date: 2020-10
 
 # ---------- directors ----------
@@ -1951,6 +1952,7 @@
   title: "人気クリエイティブ・ディレクターの佐藤カズーが制作した、後継者不足に悩む伊那谷・ざざ虫漁のCMとは？"
   url: "https://www.pen-online.jp/article/001209.html"
   media: "Pen Online"
+  image: images/pen_001209.jpg
   date: 2020-11
 - category: cm
   title: "キウイブラザーズに見る キャラの強みはブランド資産になること"
@@ -2064,6 +2066,7 @@
   title: "常識を覆す音や演出。 CMで流行をつくりたい。"
   url: "https://www.pen-online.jp/article/002936.html"
   media: "Pen Online"
+  image: images/pen_002936.jpg
   date: 2020-02
 - category: cm
   title: "雪印メグミルクCM、“シズルカット”とダンスで「何回も見たい」"
@@ -2883,11 +2886,13 @@
   title: "不惑を迎えこれからは、想像を形にする十年に。"
   url: "https://www.pen-online.jp/article/003048.html"
   media: "Pen Online"
+  image: images/pen_003048.jpg
   date: 2020-07
 - category: etc
   title: "『スター・ウォーズ』完結編で活躍する日本人のCGモデラー、成田昌隆の仕事とは。"
   url: "https://www.pen-online.jp/article/001071.html"
   media: "Pen Online"
+  image: images/pen_001071.jpg
   date: 2019-12
 - category: etc
   title: "舞台芸術の可能性を探求する――。「フェスティバル/トーキョー」が今年も池袋を中心に開催。"
@@ -2911,6 +2916,7 @@
   title: "ピクサーの作品は、想像力と技術の融合から生まれる——。『トイ・ストーリー』に携わり続けた小西園子さんが夢見る、アニメーションの未来とは？"
   url: "https://www.pen-online.jp/article/006690.html"
   media: "Pen Online"
+  image: images/pen_006690.jpg
   date: 2019-07
 - category: etc
   title: "川村元気氏 ヒットの秘訣は「要素の掛け算」と「集合的無意識」"
