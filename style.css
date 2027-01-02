@@ -330,3 +330,5 @@ mark.mk-coral{background-image:linear-gradient(var(--coral),var(--coral));color:
 .pf-stats b small{font-size:.9rem;margin-left:4px;font-weight:600}
 .tile-nolink .tile-play{display:none}
 @media (max-width:640px){.pf-stats-2{grid-template-columns:1fr 1fr}}
+.pf-stats b .count{font-size:inherit}
+.pf-stats b small,.pf-stats b small span{font-size:1rem}
